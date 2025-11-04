@@ -1,0 +1,1001 @@
+subject_id,stay_id,charttime,name,gsn,ndc,etc_rn,etccode,etcdescription
+10000032,32952584,22-07-2180 17:26,albuterol sulfate,28090,21695042308,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10000032,32952584,22-07-2180 17:26,calcium carbonate,1340,10135021101,1,733,Minerals and Electrolytes - Calcium Replacement
+10000032,32952584,22-07-2180 17:26,cholecalciferol (vitamin D3),65241,37205024678,1,670,Vitamins - D Derivatives
+10000032,32952584,22-07-2180 17:26,emtricitabine-tenofovir [Truvada],57883,35356007003,1,5849,Antiretroviral - Nucleoside and Nucleotide Analog RTIs Combinations
+10000032,32952584,22-07-2180 17:26,fluticasone [Flovent HFA],21251,49999061401,1,371,Asthma Therapy - Inhaled Corticosteroids (Glucocorticoids)
+10000032,32952584,22-07-2180 17:26,furosemide,8209,10544058430,1,250,Diuretic - Loop
+10000032,32952584,22-07-2180 17:26,lactulose,3143,11845042013,1,478,Colonic Acidifier (Ammonia Inhibitor)
+10000032,32952584,22-07-2180 17:26,nicotine,16426,10939070733,1,5604,Smoking Deterrents - Nicotine-Type
+10000032,32952584,22-07-2180 17:26,peg 3350-electrolytes,62533,10572010001,1,2889,Laxative - Saline/Osmotic Mixtures
+10000032,32952584,22-07-2180 17:26,raltegravir [Isentress],63231,35356011006,1,6072,Antiretroviral - HIV-1 Integrase Strand Transfer Inhibitors
+10000032,32952584,22-07-2180 17:26,rifaximin [Xifaxan],66295,54868615400,1,5844,Rifamycins and Related Derivative Antibiotics
+10000032,32952584,22-07-2180 17:26,sulfamethoxazole-trimethoprim,9396,10544094020,1,2656,Antibacterial Folate Antagonist - Other Combinations
+10000032,32952584,22-07-2180 17:26,tiotropium bromide [Spiriva with HandiHaler],50714,35356021530,1,6461,"Asthma/COPD - Anticholinergic Agents, Inhaled Long Acting"
+10000032,32952584,22-07-2180 17:26,tramadol,23139,10135051901,1,583,Analgesic Opioid Agonists
+10000032,33258284,06-05-2180 21:39,albuterol sulfate,28090,21695042308,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10000032,33258284,06-05-2180 21:39,emtricitabine-tenofovir [Truvada],57883,35356007003,1,5849,Antiretroviral - Nucleoside and Nucleotide Analog RTIs Combinations
+10000032,33258284,06-05-2180 21:39,ergocalciferol (vitamin D2),2169,17236064401,1,670,Vitamins - D Derivatives
+10000032,33258284,06-05-2180 21:39,furosemide,8208,10544013130,1,250,Diuretic - Loop
+10000032,33258284,06-05-2180 21:39,ipratropium bromide [Atrovent HFA],59081,12280037213,1,6460,"Asthma/COPD - Anticholinergic Agents, Inhaled Short Acting"
+10000032,33258284,06-05-2180 21:39,nicotine,16426,10939070733,1,5604,Smoking Deterrents - Nicotine-Type
+10000032,33258284,06-05-2180 21:39,peg 3350-electrolytes,62533,10572010001,1,2889,Laxative - Saline/Osmotic Mixtures
+10000032,33258284,06-05-2180 21:39,raltegravir [Isentress],63231,35356011006,1,6072,Antiretroviral - HIV-1 Integrase Strand Transfer Inhibitors
+10000032,33258284,06-05-2180 21:39,spironolactone [Aldactone],6818,16729022601,1,5658,"Diuretic - Aldosterone Receptor Antagonist, Non-selective"
+10000032,33258284,06-05-2180 21:39,spironolactone [Aldactone],6818,16729022601,2,6043,Aldosterone Receptor Antagonists
+10000032,35968195,05-08-2180 22:11,emtricitabine-tenofovir [Truvada],57883,35356007003,1,5849,Antiretroviral - Nucleoside and Nucleotide Analog RTIs Combinations
+10000032,35968195,05-08-2180 22:11,lactulose,3143,11845042013,1,478,Colonic Acidifier (Ammonia Inhibitor)
+10000032,35968195,05-08-2180 22:11,nicotine,16426,10939070733,1,5604,Smoking Deterrents - Nicotine-Type
+10000032,35968195,05-08-2180 22:11,raltegravir [Isentress],63231,35356011006,1,6072,Antiretroviral - HIV-1 Integrase Strand Transfer Inhibitors
+10000032,35968195,05-08-2180 22:11,rifaximin [Xifaxan],66295,54868615400,1,5844,Rifamycins and Related Derivative Antibiotics
+10000032,35968195,05-08-2180 22:11,tiotropium bromide [Spiriva with HandiHaler],50714,35356021530,1,6461,"Asthma/COPD - Anticholinergic Agents, Inhaled Long Acting"
+10000032,35968195,05-08-2180 22:11,tramadol,23139,10135051901,1,583,Analgesic Opioid Agonists
+10000032,38112554,26-06-2180 19:14,albuterol sulfate,28090,21695042308,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10000032,38112554,26-06-2180 19:14,calcium carbonate,1340,10135021101,1,733,Minerals and Electrolytes - Calcium Replacement
+10000032,38112554,26-06-2180 19:14,emtricitabine-tenofovir [Truvada],57883,35356007003,1,5849,Antiretroviral - Nucleoside and Nucleotide Analog RTIs Combinations
+10000032,38112554,26-06-2180 19:14,furosemide,8209,10544058430,1,250,Diuretic - Loop
+10000032,38112554,26-06-2180 19:14,lactulose,3143,11845042013,1,478,Colonic Acidifier (Ammonia Inhibitor)
+10000032,38112554,26-06-2180 19:14,nicotine,16426,10939070733,1,5604,Smoking Deterrents - Nicotine-Type
+10000032,38112554,26-06-2180 19:14,raltegravir [Isentress],63231,35356011006,1,6072,Antiretroviral - HIV-1 Integrase Strand Transfer Inhibitors
+10000032,38112554,26-06-2180 19:14,rifaximin [Xifaxan],66295,54868615400,1,5844,Rifamycins and Related Derivative Antibiotics
+10000032,38112554,26-06-2180 19:14,spironolactone,6816,16729022701,1,5658,"Diuretic - Aldosterone Receptor Antagonist, Non-selective"
+10000032,38112554,26-06-2180 19:14,spironolactone,6816,16729022701,2,6043,Aldosterone Receptor Antagonists
+10000032,38112554,26-06-2180 19:14,sulfamethoxazole-trimethoprim,9396,10544094020,1,2656,Antibacterial Folate Antagonist - Other Combinations
+10000032,38112554,26-06-2180 19:14,tiotropium bromide [Spiriva with HandiHaler],50714,35356021530,1,6461,"Asthma/COPD - Anticholinergic Agents, Inhaled Long Acting"
+10000032,38112554,26-06-2180 19:14,Tylenol Extra Strength,4490,10003011501,1,577,Analgesic or Antipyretic Non-Opioid
+10000032,39399961,23-07-2180 06:57,albuterol sulfate,28090,21695042308,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10000032,39399961,23-07-2180 06:57,calcium carbonate,1340,10135021101,1,733,Minerals and Electrolytes - Calcium Replacement
+10000032,39399961,23-07-2180 06:57,cholecalciferol (vitamin D3),65241,37205024678,1,670,Vitamins - D Derivatives
+10000032,39399961,23-07-2180 06:57,emtricitabine-tenofovir [Truvada],57883,35356007003,1,5849,Antiretroviral - Nucleoside and Nucleotide Analog RTIs Combinations
+10000032,39399961,23-07-2180 06:57,fluticasone [Flovent HFA],21251,49999061401,1,371,Asthma Therapy - Inhaled Corticosteroids (Glucocorticoids)
+10000032,39399961,23-07-2180 06:57,furosemide,8209,10544058430,1,250,Diuretic - Loop
+10000032,39399961,23-07-2180 06:57,lactulose,3143,11845042013,1,478,Colonic Acidifier (Ammonia Inhibitor)
+10000032,39399961,23-07-2180 06:57,nicotine,16426,10939070733,1,5604,Smoking Deterrents - Nicotine-Type
+10000032,39399961,23-07-2180 06:57,peg 3350-electrolytes,62533,10572010001,1,2889,Laxative - Saline/Osmotic Mixtures
+10000032,39399961,23-07-2180 06:57,raltegravir [Isentress],63231,35356011006,1,6072,Antiretroviral - HIV-1 Integrase Strand Transfer Inhibitors
+10000032,39399961,23-07-2180 06:57,rifaximin [Xifaxan],66295,54868615400,1,5844,Rifamycins and Related Derivative Antibiotics
+10000032,39399961,23-07-2180 06:57,sulfamethoxazole-trimethoprim,9396,10544094020,1,2656,Antibacterial Folate Antagonist - Other Combinations
+10000032,39399961,23-07-2180 06:57,tiotropium bromide [Spiriva with HandiHaler],50714,35356021530,1,6461,"Asthma/COPD - Anticholinergic Agents, Inhaled Long Acting"
+10000032,39399961,23-07-2180 06:57,tramadol,23139,10135051901,1,583,Analgesic Opioid Agonists
+10000084,35203156,21-11-2160 00:21,loratadine,66621,11523720001,1,290,Antihistamines - 2nd Generation
+10000084,35203156,21-11-2160 00:21,loratadine,66621,11523720001,2,3948,Antihistamines - 2nd Generation - Piperidines
+10000084,35203156,21-11-2160 00:23,Azilect,59121,16714077101,1,2688,Antiparkinson Therapy - Monoamine Oxidase Inhibitor(MAO-B)
+10000084,35203156,21-11-2160 00:23,pramipexole,31779,13668009405,1,2691,Antiparkinson Therapy - Non-ergot Dopamine Agonist Agents
+10000084,35203156,21-11-2160 00:23,Pravachol,20741,10135050090,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10000084,35203156,21-11-2160 00:24,rivastigmine,62870,16714011501,1,564,Alzheimer's Disease Therapy - Cholinesterase Inhibitors
+10000084,36954971,27-12-2160 19:11,Seroquel,34187,12280003015,1,3707,Antipsychotic -Atypical Dopamine-Serotonin Antag-Dibenzothiazepine Der
+10000084,36954971,27-12-2160 19:11,Seroquel,34187,12280003015,2,6126,Bipolar Therapy Agents - Atypical Antipsychotics
+10000084,36954971,27-12-2160 19:12,loratadine,66621,11523720001,1,290,Antihistamines - 2nd Generation
+10000084,36954971,27-12-2160 19:12,loratadine,66621,11523720001,2,3948,Antihistamines - 2nd Generation - Piperidines
+10000084,36954971,27-12-2160 19:15,pravastatin,20741,10135050090,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10000084,36954971,27-12-2160 19:15,rasagiline,59121,16714077101,1,2688,Antiparkinson Therapy - Monoamine Oxidase Inhibitor(MAO-B)
+10000084,36954971,27-12-2160 19:16,rivastigmine,62871,16714011601,1,564,Alzheimer's Disease Therapy - Cholinesterase Inhibitors
+10000084,36954971,27-12-2160 19:17,pramipexole,31781,13668009105,1,2691,Antiparkinson Therapy - Non-ergot Dopamine Agonist Agents
+10000108,36533795,27-09-2163 16:53,penicillin V potassium,8880,10544029730,1,2,Penicillin Antibiotic - Natural
+10000117,32642808,15-11-2181 01:24,omeprazole magnesium [Prilosec],64775,70515061001,1,445,Gastric Acid Secretion Reducing Agents - Proton Pump Inhibitors (PPIs)
+10000178,31721172,08-04-2157 12:03,*HTN med ,0,0,1,,
+10000178,31721172,08-04-2157 12:03,Ibuprofen IB,8346,10135014301,1,3925,NSAID Analgesics (COX Non-Specific) - Propionic Acid Derivatives
+10000635,31767754,29-09-2138 11:30,ibuprofen,8350,10544007120,1,3925,NSAID Analgesics (COX Non-Specific) - Propionic Acid Derivatives
+10000635,31767754,29-09-2138 11:30,meclizine [Antivert],4731,10754097901,1,3001,Antiemetic - Antihistamines
+10000635,31767754,29-09-2138 11:30,meloxicam,29157,10544031930,1,3927,NSAID Analgesics (COX Non-Specific) - Oxicam Derivatives
+10000635,31767754,29-09-2138 11:30,metformin,13318,16590031330,1,156,Insulin Response Enhancers - Biguanides
+10000635,31767754,29-09-2138 11:30,triamterene-hydrochlorothiazid,21718,10135058101,1,2713,Diuretic - Potassium Sparing-Thiazide and Related Combinations
+10000635,38135254,15-08-2141 12:29,ibuprofen,8350,10544007120,1,3925,NSAID Analgesics (COX Non-Specific) - Propionic Acid Derivatives
+10000635,38135254,15-08-2141 12:29,meclizine [Antivert],4731,10754097901,1,3001,Antiemetic - Antihistamines
+10000635,38135254,15-08-2141 12:29,meloxicam,29157,10544031930,1,3927,NSAID Analgesics (COX Non-Specific) - Oxicam Derivatives
+10000635,38135254,15-08-2141 12:29,metformin,13318,16590031330,1,156,Insulin Response Enhancers - Biguanides
+10000635,38135254,15-08-2141 12:29,omeprazole,33530,10544034130,1,445,Gastric Acid Secretion Reducing Agents - Proton Pump Inhibitors (PPIs)
+10000635,38135254,15-08-2141 12:29,triamterene-hydrochlorothiazid,21718,10135058101,1,2713,Diuretic - Potassium Sparing-Thiazide and Related Combinations
+10000764,35420907,15-10-2132 07:48,metoprolol tartrate,5132,16590031730,1,2530,Beta Blockers Cardiac Selective
+10000764,35420907,15-10-2132 07:49,metoprolol tartrate,5132,16590031730,1,2530,Beta Blockers Cardiac Selective
+10000764,35420907,15-10-2132 07:49,Plavix,38164,13668014105,1,5795,Platelet Aggregation Inhibitors - Thienopyridine Agents
+10000764,35420907,15-10-2132 07:49,pravastatin,49758,16252052950,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10000764,35420907,15-10-2132 07:50,aspirin,22159,45802064287,1,575,Salicylate Analgesics
+10000764,35420907,15-10-2132 07:50,aspirin,22159,45802064287,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10000764,35420907,15-10-2132 07:50,glucosamine-chondroitin,34069,11822881240,1,1081,Alternative Therapy - Antiarthritics
+10000898,30017875,13-03-2188 18:57,atorvastatin [Lipitor],29967,10135064910,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10000898,30017875,13-03-2188 18:57,lidocaine,43256,10544037630,1,3932,Dermatological - Topical Local Anesthetic Amides
+10000898,30017875,13-03-2188 18:57,omeprazole [Prilosec],43136,12280024530,1,445,Gastric Acid Secretion Reducing Agents - Proton Pump Inhibitors (PPIs)
+10000898,30017875,13-03-2188 18:57,Reclast,59404,23155018631,1,176,Bone Resorption Inhibitors - Bisphosphonates
+10000898,30017875,13-03-2188 18:57,Vitamin D-3,65772,11845015469,1,670,Vitamins - D Derivatives
+10000935,32845079,23-08-2187 18:04,Albuterol Sulfate,28090,21695042308,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10000935,32845079,23-08-2187 18:04,bupropion HCl [Budeprion SR],31439,50090115000,1,5605,Smoking Deterrents - NE and Dopamine Reuptake Inhibitor (NDRI)-Type
+10000935,32845079,23-08-2187 18:04,ergocalciferol (vitamin D2),2169,17236064401,1,670,Vitamins - D Derivatives
+10000935,32845079,23-08-2187 18:04,gabapentin,21413,10135064401,1,6030,Anticonvulsant - GABA Analogs
+10000935,32845079,23-08-2187 18:04,ibuprofen,8350,10544007120,1,3925,NSAID Analgesics (COX Non-Specific) - Propionic Acid Derivatives
+10000935,32845079,23-08-2187 18:04,ondansetron HCl,16392,16590046405,1,457,Antiemetic - Selective Serotonin 5-HT3 Antagonists
+10000935,32845079,23-08-2187 18:04,prochlorperazine maleate,3848,10135036701,1,2597,"Antipsychotic - Phenothiazines, Piperazine"
+10000935,32845079,23-08-2187 18:04,prochlorperazine maleate,3848,10135036701,2,4544,Antiemetic - Phenothiazines
+10000935,32845079,23-08-2187 18:04,sertraline,46229,13668000601,1,530,Antidepressant - Selective Serotonin Reuptake Inhibitors (SSRIs)
+10000935,32845079,23-08-2187 18:04,simvastatin,16579,10135051105,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10000935,32845079,23-08-2187 18:04,spironolactone [Aldactone],6818,16729022601,1,5658,"Diuretic - Aldosterone Receptor Antagonist, Non-selective"
+10000935,32845079,23-08-2187 18:04,spironolactone [Aldactone],6818,16729022601,2,6043,Aldosterone Receptor Antagonists
+10000935,32845079,23-08-2187 18:04,tizanidine,27447,10144059215,1,649,Skeletal Muscle Relaxant - Central Muscle Relaxants
+10000935,32845079,23-08-2187 18:04,trazodone,46242,10544053290,1,2812,Antidepressant - Serotonin-2 Antagonist-Reuptake Inhibitors (SARIs)
+10000935,32845079,23-08-2187 18:04,Triamcinolone Acetonide,7594,10038024505,1,3326,Dermatological - Glucocorticoid
+10000935,32845079,23-08-2187 18:04,Vitamin B-12,2329,10039004902,1,781,"Vitamins - B-12, Cyanocobalamin and derivatives"
+10000935,35197384,11-07-2187 09:56,Albuterol Sulfate,28090,21695042308,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10000935,35197384,11-07-2187 09:56,bupropion HCl [Budeprion SR],31439,50090115000,1,5605,Smoking Deterrents - NE and Dopamine Reuptake Inhibitor (NDRI)-Type
+10000935,35197384,11-07-2187 09:56,ergocalciferol (vitamin D2),2169,17236064401,1,670,Vitamins - D Derivatives
+10000935,35197384,11-07-2187 09:56,gabapentin,21413,10135064401,1,6030,Anticonvulsant - GABA Analogs
+10000935,35197384,11-07-2187 09:56,ibuprofen,8350,10544007120,1,3925,NSAID Analgesics (COX Non-Specific) - Propionic Acid Derivatives
+10000935,35197384,11-07-2187 09:56,sertraline,46229,13668000601,1,530,Antidepressant - Selective Serotonin Reuptake Inhibitors (SSRIs)
+10000935,35197384,11-07-2187 09:56,simvastatin,16579,10135051105,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10000935,35197384,11-07-2187 09:56,tizanidine,27447,10144059215,1,649,Skeletal Muscle Relaxant - Central Muscle Relaxants
+10000935,35197384,11-07-2187 09:56,trazodone,46242,10544053290,1,2812,Antidepressant - Serotonin-2 Antagonist-Reuptake Inhibitors (SARIs)
+10000935,35197384,11-07-2187 09:56,Triamcinolone Acetonide,7594,10038024505,1,3326,Dermatological - Glucocorticoid
+10000935,35197384,11-07-2187 09:56,Vitamin B-12,2329,10039004902,1,781,"Vitamins - B-12, Cyanocobalamin and derivatives"
+10000935,37059738,26-09-2187 16:08,Albuterol Sulfate,28090,21695042308,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10000935,37059738,26-09-2187 16:08,bupropion HCl [Budeprion SR],31439,50090115000,1,5605,Smoking Deterrents - NE and Dopamine Reuptake Inhibitor (NDRI)-Type
+10000935,37059738,26-09-2187 16:08,enoxaparin,19331,35356048110,1,805,Low Molecular Weight Heparins
+10000935,37059738,26-09-2187 16:08,ergocalciferol (vitamin D2),2169,17236064401,1,670,Vitamins - D Derivatives
+10000935,37059738,26-09-2187 16:08,gabapentin,21413,10135064401,1,6030,Anticonvulsant - GABA Analogs
+10000935,37059738,26-09-2187 16:08,ibuprofen,8350,10544007120,1,3925,NSAID Analgesics (COX Non-Specific) - Propionic Acid Derivatives
+10000935,37059738,26-09-2187 16:08,ondansetron HCl,16392,16590046405,1,457,Antiemetic - Selective Serotonin 5-HT3 Antagonists
+10000935,37059738,26-09-2187 16:08,oxycodone,4225,10544038156,1,583,Analgesic Opioid Agonists
+10000935,37059738,26-09-2187 16:08,prochlorperazine maleate,3848,10135036701,1,2597,"Antipsychotic - Phenothiazines, Piperazine"
+10000935,37059738,26-09-2187 16:08,prochlorperazine maleate,3848,10135036701,2,4544,Antiemetic - Phenothiazines
+10000935,37059738,26-09-2187 16:08,sertraline,46229,13668000601,1,530,Antidepressant - Selective Serotonin Reuptake Inhibitors (SSRIs)
+10000935,37059738,26-09-2187 16:08,simvastatin,16579,10135051105,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10000935,37059738,26-09-2187 16:08,spironolactone [Aldactone],6818,16729022601,1,5658,"Diuretic - Aldosterone Receptor Antagonist, Non-selective"
+10000935,37059738,26-09-2187 16:08,spironolactone [Aldactone],6818,16729022601,2,6043,Aldosterone Receptor Antagonists
+10000935,37059738,26-09-2187 16:08,trazodone,46241,10544034630,1,2812,Antidepressant - Serotonin-2 Antagonist-Reuptake Inhibitors (SARIs)
+10000935,37059738,26-09-2187 16:08,trazodone,46242,10544053290,1,2812,Antidepressant - Serotonin-2 Antagonist-Reuptake Inhibitors (SARIs)
+10000935,37059738,26-09-2187 16:08,Vitamin B-12,2329,10039004902,1,781,"Vitamins - B-12, Cyanocobalamin and derivatives"
+10000935,37290428,27-05-2186 08:06,Albuterol Sulfate,28090,21695042308,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10000935,37290428,27-05-2186 08:06,Budeprion SR,31439,50090115000,1,5605,Smoking Deterrents - NE and Dopamine Reuptake Inhibitor (NDRI)-Type
+10000935,37290428,27-05-2186 08:06,ergocalciferol (vitamin D2),2169,17236064401,1,670,Vitamins - D Derivatives
+10000935,37290428,27-05-2186 08:06,sertraline,46229,13668000601,1,530,Antidepressant - Selective Serotonin Reuptake Inhibitors (SSRIs)
+10000935,37290428,27-05-2186 08:06,simvastatin,16579,10135051105,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10000935,37290428,27-05-2186 08:06,tizanidine,27447,10144059215,1,649,Skeletal Muscle Relaxant - Central Muscle Relaxants
+10000935,37290428,27-05-2186 08:06,trazodone,46242,10544053290,1,2812,Antidepressant - Serotonin-2 Antagonist-Reuptake Inhibitors (SARIs)
+10000935,37290428,27-05-2186 08:06,Triamcinolone Acetonide,7594,10038024505,1,3326,Dermatological - Glucocorticoid
+10000935,37290428,27-05-2186 08:06,Vitamin B-12,2329,10039004902,1,781,"Vitamins - B-12, Cyanocobalamin and derivatives"
+10000935,37499077,10-10-2187 18:17,Albuterol Sulfate,28090,21695042308,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10000935,37499077,10-10-2187 18:17,bupropion HCl [Budeprion SR],31439,50090115000,1,5605,Smoking Deterrents - NE and Dopamine Reuptake Inhibitor (NDRI)-Type
+10000935,37499077,10-10-2187 18:17,docusate sodium,3009,10135011101,1,414,Laxative - Surfactant
+10000935,37499077,10-10-2187 18:17,"food supplement, lactose-free [Ensure]",1933,10939002622,1,772,Dietary Product - Dietary Supplements
+10000935,37499077,10-10-2187 18:17,gabapentin,21413,10135064401,1,6030,Anticonvulsant - GABA Analogs
+10000935,37499077,10-10-2187 18:17,ibuprofen,8350,10544007120,1,3925,NSAID Analgesics (COX Non-Specific) - Propionic Acid Derivatives
+10000935,37499077,10-10-2187 18:17,omeprazole,33530,10544034130,1,445,Gastric Acid Secretion Reducing Agents - Proton Pump Inhibitors (PPIs)
+10000935,37499077,10-10-2187 18:17,ondansetron HCl,16392,16590046405,1,457,Antiemetic - Selective Serotonin 5-HT3 Antagonists
+10000935,37499077,10-10-2187 18:17,oxycodone,4225,10544038156,1,583,Analgesic Opioid Agonists
+10000935,37499077,10-10-2187 18:17,polyethylene glycol 3350,34313,10572081005,1,409,Laxative - Saline and Osmotic
+10000935,37499077,10-10-2187 18:17,prochlorperazine maleate,3848,10135036701,1,2597,"Antipsychotic - Phenothiazines, Piperazine"
+10000935,37499077,10-10-2187 18:17,prochlorperazine maleate,3848,10135036701,2,4544,Antiemetic - Phenothiazines
+10000935,37499077,10-10-2187 18:17,sertraline,46229,13668000601,1,530,Antidepressant - Selective Serotonin Reuptake Inhibitors (SSRIs)
+10000935,37499077,10-10-2187 18:17,simvastatin,16579,10135051105,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10000935,37499077,10-10-2187 18:17,spironolactone [Aldactone],6818,16729022601,1,5658,"Diuretic - Aldosterone Receptor Antagonist, Non-selective"
+10000935,37499077,10-10-2187 18:17,spironolactone [Aldactone],6818,16729022601,2,6043,Aldosterone Receptor Antagonists
+10000935,37499077,10-10-2187 18:17,trazodone,46241,10544034630,1,2812,Antidepressant - Serotonin-2 Antagonist-Reuptake Inhibitors (SARIs)
+10000935,37499077,10-10-2187 18:17,trazodone,46242,10544053290,1,2812,Antidepressant - Serotonin-2 Antagonist-Reuptake Inhibitors (SARIs)
+10000935,37499077,10-10-2187 18:17,Vitamin B-12,2329,10039004902,1,781,"Vitamins - B-12, Cyanocobalamin and derivatives"
+10000951,35942449,30-09-2155 20:49,Celexa,46203,10544017930,1,530,Antidepressant - Selective Serotonin Reuptake Inhibitors (SSRIs)
+10000980,30905710,27-06-2189 07:24,aspirin,16995,10135017301,1,575,Salicylate Analgesics
+10000980,30905710,27-06-2189 07:24,aspirin,16995,10135017301,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10000980,30905710,27-06-2189 07:24,blood sugar diagnostic,6373,10585086504,1,3510,Medical Supplies and DME - Blood Glucose Tests
+10000980,30905710,27-06-2189 07:24,blood sugar diagnostic,6373,10585086504,2,5904,"Medical Supply, FDB Superset"
+10000980,30905710,27-06-2189 07:24,cholecalciferol (vitamin D3),64176,10939052444,1,670,Vitamins - D Derivatives
+10000980,30905710,27-06-2189 07:24,clopidogrel [Plavix],38164,13668014105,1,5795,Platelet Aggregation Inhibitors - Thienopyridine Agents
+10000980,30905710,27-06-2189 07:24,diphenhydramine HCl [Sleep Aid (diphenhydramine)],11582,10135014901,1,286,Antihistamine - 1st Generation - Ethanolamines
+10000980,30905710,27-06-2189 07:24,diphenhydramine HCl [Sleep Aid (diphenhydramine)],11582,10135014901,2,3152,Antihistamines - 1st Generation
+10000980,30905710,27-06-2189 07:24,ferrous sulfate [Feosol],1645,10006070015,1,785,Minerals and Electrolytes - Iron
+10000980,30905710,27-06-2189 07:24,furosemide,8209,10544058430,1,250,Diuretic - Loop
+10000980,30905710,27-06-2189 07:24,insulin NPH & regular human [Humulin 70/30],16311,32849070801,1,6086,Human Insulins - Fixed Combinations
+10000980,30905710,27-06-2189 07:24,lisinopril,41567,16729019801,1,224,ACE Inhibitors
+10000980,30905710,27-06-2189 07:24,multivitamin,2532,10003011602,1,701,Multivitamins
+10000980,30905710,27-06-2189 07:24,nifedipine,12060,10370067801,1,4609,Calcium Channel Blockers - Dihydropyridines
+10000980,30905710,27-06-2189 07:24,nitroglycerin [Nitrostat],474,43598043501,1,206,Antianginal - Coronary Vasodilators (Nitrates)
+10000980,30905710,27-06-2189 07:24,pravastatin,49758,16252052950,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10000980,30905710,27-06-2189 07:24,ranitidine HCl,11673,10544034460,1,443,Gastric Acid Secretion Reducers - Histamine H2-Receptor Antagonists
+10000980,30905710,27-06-2189 07:24,ReliOn Ultra Thin Plus Lancets,11186,10939033122,1,1158,Medical Supplies and DME - Glucose Monitoring Test Supplies
+10000980,30905710,27-06-2189 07:24,ReliOn Ultra Thin Plus Lancets,11186,10939033122,2,5904,"Medical Supply, FDB Superset"
+10000980,30905710,27-06-2189 07:24,sevelamer carbonate [Renvela],63473,16714081401,1,483,Phosphate Binders
+10000980,31236252,14-08-2193 22:22,allopurinol,2535,11289101302,1,2602,Hyperuricemia Therapy - Xanthine Oxidase Inhibitors
+10000980,31236252,14-08-2193 22:22,aspirin,16995,10135017301,1,575,Salicylate Analgesics
+10000980,31236252,14-08-2193 22:22,aspirin,16995,10135017301,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10000980,31236252,14-08-2193 22:22,atorvastatin,45772,10135065305,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10000980,31236252,14-08-2193 22:22,calcitriol,2185,23155011901,1,670,Vitamins - D Derivatives
+10000980,31236252,14-08-2193 22:22,calcitriol,2185,23155011901,2,5885,Hyperparathyroid Treatment Agents - Vitamin D Analog-Type
+10000980,31236252,14-08-2193 22:22,carvedilol,19293,10135063701,1,214,Alpha-Beta Blockers
+10000980,31236252,14-08-2193 22:22,gabapentin,21413,10135064401,1,6030,Anticonvulsant - GABA Analogs
+10000980,31236252,14-08-2193 22:22,insulin NPH and regular human [Humulin 70/30],16311,32849070801,1,6086,Human Insulins - Fixed Combinations
+10000980,31236252,14-08-2193 22:22,nifedipine,12060,10370067801,1,4609,Calcium Channel Blockers - Dihydropyridines
+10000980,31236252,14-08-2193 22:22,torsemide,21408,31722053101,1,250,Diuretic - Loop
+10000980,31499674,16-07-2191 12:00,acetaminophen,4489,10135012301,1,577,Analgesic or Antipyretic Non-Opioid
+10000980,31499674,16-07-2191 12:00,allopurinol,2535,11289101302,1,2602,Hyperuricemia Therapy - Xanthine Oxidase Inhibitors
+10000980,31499674,16-07-2191 12:00,aspirin,16995,10135017301,1,575,Salicylate Analgesics
+10000980,31499674,16-07-2191 12:00,aspirin,16995,10135017301,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10000980,31499674,16-07-2191 12:00,atorvastatin,45772,10135065305,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10000980,31499674,16-07-2191 12:00,blood sugar diagnostic [OneTouch Ultra Test],6373,10585086504,1,3510,Medical Supplies and DME - Blood Glucose Tests
+10000980,31499674,16-07-2191 12:00,blood sugar diagnostic [OneTouch Ultra Test],6373,10585086504,2,5904,"Medical Supply, FDB Superset"
+10000980,31499674,16-07-2191 12:00,carvedilol,19293,10135063701,1,214,Alpha-Beta Blockers
+10000980,31499674,16-07-2191 12:00,cholecalciferol (vitamin D3),2173,11845014770,1,670,Vitamins - D Derivatives
+10000980,31499674,16-07-2191 12:00,clopidogrel [Plavix],38164,13668014105,1,5795,Platelet Aggregation Inhibitors - Thienopyridine Agents
+10000980,31499674,16-07-2191 12:00,docusate sodium,3009,10135011101,1,414,Laxative - Surfactant
+10000980,31499674,16-07-2191 12:00,furosemide [Lasix],8208,10544013130,1,250,Diuretic - Loop
+10000980,31499674,16-07-2191 12:00,gabapentin,21413,10135064401,1,6030,Anticonvulsant - GABA Analogs
+10000980,31499674,16-07-2191 12:00,insulin NPH and regular human [Humulin 70/30],16311,32849070801,1,6086,Human Insulins - Fixed Combinations
+10000980,31499674,16-07-2191 12:00,lancets [OneTouch UltraSoft Lancets],11186,10939033122,1,1158,Medical Supplies and DME - Glucose Monitoring Test Supplies
+10000980,31499674,16-07-2191 12:00,lancets [OneTouch UltraSoft Lancets],11186,10939033122,2,5904,"Medical Supply, FDB Superset"
+10000980,31499674,16-07-2191 12:00,lisinopril,392,16590035660,1,224,ACE Inhibitors
+10000980,31499674,16-07-2191 12:00,multivitamin,2532,10003011602,1,701,Multivitamins
+10000980,31499674,16-07-2191 12:00,nifedipine,12059,10370067701,1,4609,Calcium Channel Blockers - Dihydropyridines
+10000980,31499674,16-07-2191 12:00,nitroglycerin [Nitrostat],474,43598043501,1,206,Antianginal - Coronary Vasodilators (Nitrates)
+10000980,31499674,16-07-2191 12:00,pantoprazole,39545,13668009605,1,445,Gastric Acid Secretion Reducing Agents - Proton Pump Inhibitors (PPIs)
+10000980,31499674,16-07-2191 12:00,"pen needle, diabetic [BD Insulin Pen Needle UF Short]",49240,11822576450,1,1157,Medical Supplies and DME - Insulin Needles-Syringes and Admin Supplies
+10000980,31499674,16-07-2191 12:00,"pen needle, diabetic [BD Insulin Pen Needle UF Short]",49240,11822576450,2,5904,"Medical Supply, FDB Superset"
+10000980,31499674,16-07-2191 12:00,torsemide,21408,31722053101,1,250,Diuretic - Loop
+10000980,31499674,16-07-2191 12:00,warfarin,18080,15330026601,1,806,Anticoagulants - Coumarin
+10000980,31499674,16-07-2191 12:00,warfarin,19486,15330026701,1,806,Anticoagulants - Coumarin
+10000980,33706525,28-09-2190 12:14,aspirin,16995,10135017301,1,575,Salicylate Analgesics
+10000980,33706525,28-09-2190 12:14,aspirin,16995,10135017301,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10000980,33706525,28-09-2190 12:14,atorvastatin,45772,10135065305,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10000980,33706525,28-09-2190 12:14,blood sugar diagnostic,6373,10585086504,1,3510,Medical Supplies and DME - Blood Glucose Tests
+10000980,33706525,28-09-2190 12:14,blood sugar diagnostic,6373,10585086504,2,5904,"Medical Supply, FDB Superset"
+10000980,33706525,28-09-2190 12:14,carvedilol,28109,10135063401,1,214,Alpha-Beta Blockers
+10000980,33706525,28-09-2190 12:14,cholecalciferol (vitamin D3),64176,10939052444,1,670,Vitamins - D Derivatives
+10000980,33706525,28-09-2190 12:14,clopidogrel [Plavix],38164,13668014105,1,5795,Platelet Aggregation Inhibitors - Thienopyridine Agents
+10000980,33706525,28-09-2190 12:14,diphenhydramine HCl [Sleep Aid (diphenhydramine)],11582,10135014901,1,286,Antihistamine - 1st Generation - Ethanolamines
+10000980,33706525,28-09-2190 12:14,diphenhydramine HCl [Sleep Aid (diphenhydramine)],11582,10135014901,2,3152,Antihistamines - 1st Generation
+10000980,33706525,28-09-2190 12:14,ferrous sulfate [Feosol],1645,10006070015,1,785,Minerals and Electrolytes - Iron
+10000980,33706525,28-09-2190 12:14,furosemide,8209,10544058430,1,250,Diuretic - Loop
+10000980,33706525,28-09-2190 12:14,insulin NPH and regular human [Humulin 70/30],16311,32849070801,1,6086,Human Insulins - Fixed Combinations
+10000980,33706525,28-09-2190 12:14,lisinopril,41567,16729019801,1,224,ACE Inhibitors
+10000980,33706525,28-09-2190 12:14,multivitamin,2532,10003011602,1,701,Multivitamins
+10000980,33706525,28-09-2190 12:14,nifedipine,12060,10370067801,1,4609,Calcium Channel Blockers - Dihydropyridines
+10000980,33706525,28-09-2190 12:14,nitroglycerin [Nitrostat],474,43598043501,1,206,Antianginal - Coronary Vasodilators (Nitrates)
+10000980,33706525,28-09-2190 12:14,ranitidine HCl,11673,10544034460,1,443,Gastric Acid Secretion Reducers - Histamine H2-Receptor Antagonists
+10000980,33706525,28-09-2190 12:14,ReliOn Ultra Thin Plus Lancets,11186,10939033122,1,1158,Medical Supplies and DME - Glucose Monitoring Test Supplies
+10000980,33706525,28-09-2190 12:14,ReliOn Ultra Thin Plus Lancets,11186,10939033122,2,5904,"Medical Supply, FDB Superset"
+10000980,34277585,03-01-2188 13:29,atenolol,5138,10544017130,1,2530,Beta Blockers Cardiac Selective
+10000980,34277585,03-01-2188 13:29,clonidine,343,16590047704,1,2718,Central Alpha-2 Receptor Agonists
+10000980,34277585,03-01-2188 13:29,Enteric Coated Aspirin,4381,10135012601,1,575,Salicylate Analgesics
+10000980,34277585,03-01-2188 13:29,Enteric Coated Aspirin,4381,10135012601,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10000980,34277585,03-01-2188 13:29,Humulin 70/30,16311,32849070801,1,6086,Human Insulins - Fixed Combinations
+10000980,34277585,03-01-2188 13:29,hydrochlorothiazide,8182,10135013410,1,254,Diuretic - Thiazides and Related
+10000980,34277585,03-01-2188 13:29,multivitamin,2532,10003011602,1,701,Multivitamins
+10000980,34277585,03-01-2188 13:29,Nifediac CC,12060,10370067801,1,4609,Calcium Channel Blockers - Dihydropyridines
+10000980,34277585,03-01-2188 13:29,Nitrostat,474,43598043501,1,206,Antianginal - Coronary Vasodilators (Nitrates)
+10000980,34277585,03-01-2188 13:29,Plavix,38164,13668014105,1,5795,Platelet Aggregation Inhibitors - Thienopyridine Agents
+10000980,34277585,03-01-2188 13:29,ranitidine HCl,11674,10544036030,1,443,Gastric Acid Secretion Reducers - Histamine H2-Receptor Antagonists
+10000980,34277585,03-01-2188 13:29,simvastatin,40238,10135051205,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10000980,35392246,06-11-2190 16:10,allopurinol,2535,11289101302,1,2602,Hyperuricemia Therapy - Xanthine Oxidase Inhibitors
+10000980,35392246,06-11-2190 16:10,aspirin,16995,10135017301,1,575,Salicylate Analgesics
+10000980,35392246,06-11-2190 16:10,aspirin,16995,10135017301,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10000980,35392246,06-11-2190 16:10,atorvastatin,45772,10135065305,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10000980,35392246,06-11-2190 16:10,blood sugar diagnostic,6373,10585086504,1,3510,Medical Supplies and DME - Blood Glucose Tests
+10000980,35392246,06-11-2190 16:10,blood sugar diagnostic,6373,10585086504,2,5904,"Medical Supply, FDB Superset"
+10000980,35392246,06-11-2190 16:10,carvedilol,28109,10135063401,1,214,Alpha-Beta Blockers
+10000980,35392246,06-11-2190 16:10,cholecalciferol (vitamin D3),64176,10939052444,1,670,Vitamins - D Derivatives
+10000980,35392246,06-11-2190 16:10,clopidogrel [Plavix],38164,13668014105,1,5795,Platelet Aggregation Inhibitors - Thienopyridine Agents
+10000980,35392246,06-11-2190 16:10,diphenhydramine HCl [Sleep Aid (diphenhydramine)],11582,10135014901,1,286,Antihistamine - 1st Generation - Ethanolamines
+10000980,35392246,06-11-2190 16:10,diphenhydramine HCl [Sleep Aid (diphenhydramine)],11582,10135014901,2,3152,Antihistamines - 1st Generation
+10000980,35392246,06-11-2190 16:10,ferrous sulfate [Feosol],1645,10006070015,1,785,Minerals and Electrolytes - Iron
+10000980,35392246,06-11-2190 16:10,furosemide,8209,10544058430,1,250,Diuretic - Loop
+10000980,35392246,06-11-2190 16:10,insulin NPH and regular human [Humulin 70/30],16311,32849070801,1,6086,Human Insulins - Fixed Combinations
+10000980,35392246,06-11-2190 16:10,lisinopril,392,16590035660,1,224,ACE Inhibitors
+10000980,35392246,06-11-2190 16:10,multivitamin,2532,10003011602,1,701,Multivitamins
+10000980,35392246,06-11-2190 16:10,nifedipine,12060,10370067801,1,4609,Calcium Channel Blockers - Dihydropyridines
+10000980,35392246,06-11-2190 16:10,nitroglycerin [Nitrostat],474,43598043501,1,206,Antianginal - Coronary Vasodilators (Nitrates)
+10000980,35392246,06-11-2190 16:10,ranitidine HCl,11673,10544034460,1,443,Gastric Acid Secretion Reducers - Histamine H2-Receptor Antagonists
+10000980,35392246,06-11-2190 16:10,ReliOn Ultra Thin Plus Lancets,11186,10939033122,1,1158,Medical Supplies and DME - Glucose Monitoring Test Supplies
+10000980,35392246,06-11-2190 16:10,ReliOn Ultra Thin Plus Lancets,11186,10939033122,2,5904,"Medical Supply, FDB Superset"
+10000980,36263569,23-02-2189 10:07,aspirin,16995,10135017301,1,575,Salicylate Analgesics
+10000980,36263569,23-02-2189 10:07,aspirin,16995,10135017301,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10000980,36263569,23-02-2189 10:07,blood sugar diagnostic,6373,10585086504,1,3510,Medical Supplies and DME - Blood Glucose Tests
+10000980,36263569,23-02-2189 10:07,blood sugar diagnostic,6373,10585086504,2,5904,"Medical Supply, FDB Superset"
+10000980,36263569,23-02-2189 10:07,clopidogrel [Plavix],38164,13668014105,1,5795,Platelet Aggregation Inhibitors - Thienopyridine Agents
+10000980,36263569,23-02-2189 10:07,diphenhydramine HCl [Sleep Aid (diphenhydramine)],11582,10135014901,1,286,Antihistamine - 1st Generation - Ethanolamines
+10000980,36263569,23-02-2189 10:07,diphenhydramine HCl [Sleep Aid (diphenhydramine)],11582,10135014901,2,3152,Antihistamines - 1st Generation
+10000980,36263569,23-02-2189 10:07,furosemide,8209,10544058430,1,250,Diuretic - Loop
+10000980,36263569,23-02-2189 10:07,insulin NPH & regular human [Humulin 70/30],16311,32849070801,1,6086,Human Insulins - Fixed Combinations
+10000980,36263569,23-02-2189 10:07,lisinopril,41567,16729019801,1,224,ACE Inhibitors
+10000980,36263569,23-02-2189 10:07,multivitamin,2532,10003011602,1,701,Multivitamins
+10000980,36263569,23-02-2189 10:07,nifedipine,12060,10370067801,1,4609,Calcium Channel Blockers - Dihydropyridines
+10000980,36263569,23-02-2189 10:07,nitroglycerin [Nitrostat],474,43598043501,1,206,Antianginal - Coronary Vasodilators (Nitrates)
+10000980,36263569,23-02-2189 10:07,pravastatin,49758,16252052950,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10000980,36263569,23-02-2189 10:07,ranitidine HCl,11673,10544034460,1,443,Gastric Acid Secretion Reducers - Histamine H2-Receptor Antagonists
+10000980,36263569,23-02-2189 10:07,ReliOn Ultra Thin Plus Lancets,11186,10939033122,1,1158,Medical Supplies and DME - Glucose Monitoring Test Supplies
+10000980,36263569,23-02-2189 10:07,ReliOn Ultra Thin Plus Lancets,11186,10939033122,2,5904,"Medical Supply, FDB Superset"
+10000980,36263569,23-02-2189 10:07,sevelamer carbonate [Renvela],63473,16714081401,1,483,Phosphate Binders
+10000980,36549081,30-05-2191 12:49,allopurinol,2535,11289101302,1,2602,Hyperuricemia Therapy - Xanthine Oxidase Inhibitors
+10000980,36549081,30-05-2191 12:49,aspirin,16995,10135017301,1,575,Salicylate Analgesics
+10000980,36549081,30-05-2191 12:49,aspirin,16995,10135017301,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10000980,36549081,30-05-2191 12:49,atorvastatin,45772,10135065305,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10000980,36549081,30-05-2191 12:49,carvedilol,22233,10135063501,1,214,Alpha-Beta Blockers
+10000980,36549081,30-05-2191 12:49,docusate sodium,3009,10135011101,1,414,Laxative - Surfactant
+10000980,36549081,30-05-2191 12:51,clopidogrel [Plavix],38164,13668014105,1,5795,Platelet Aggregation Inhibitors - Thienopyridine Agents
+10000980,36549081,30-05-2191 12:51,furosemide,8208,10544013130,1,250,Diuretic - Loop
+10000980,36549081,30-05-2191 12:51,gabapentin,21413,10135064401,1,6030,Anticonvulsant - GABA Analogs
+10000980,36549081,30-05-2191 12:51,insulin NPH and regular human [Humulin 70/30],16311,32849070801,1,6086,Human Insulins - Fixed Combinations
+10000980,36549081,30-05-2191 12:51,lisinopril,392,16590035660,1,224,ACE Inhibitors
+10000980,36549081,30-05-2191 12:51,multivitamin,2532,10003011602,1,701,Multivitamins
+10000980,36549081,30-05-2191 12:51,nifedipine,12059,10370067701,1,4609,Calcium Channel Blockers - Dihydropyridines
+10000980,36549081,30-05-2191 12:51,nitroglycerin [Nitrostat],474,43598043501,1,206,Antianginal - Coronary Vasodilators (Nitrates)
+10000980,36549081,30-05-2191 12:51,pantoprazole,27462,13668009705,1,445,Gastric Acid Secretion Reducing Agents - Proton Pump Inhibitors (PPIs)
+10000980,36549081,30-05-2191 12:51,sennosides [Senna-Gen],19964,10135031401,1,411,Laxative - Stimulant
+10000980,36549081,30-05-2191 16:20,warfarin,19486,15330026701,1,806,Anticoagulants - Coumarin
+10000980,36549081,30-05-2191 16:21,acetaminophen,4489,10135012301,1,577,Analgesic or Antipyretic Non-Opioid
+10000980,36549081,30-05-2191 16:21,warfarin,18080,15330026601,1,806,Anticoagulants - Coumarin
+10000980,38221815,03-04-2191 13:04,allopurinol,2535,11289101302,1,2602,Hyperuricemia Therapy - Xanthine Oxidase Inhibitors
+10000980,38221815,03-04-2191 13:04,aspirin,16995,10135017301,1,575,Salicylate Analgesics
+10000980,38221815,03-04-2191 13:04,aspirin,16995,10135017301,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10000980,38221815,03-04-2191 13:04,atorvastatin,45772,10135065305,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10000980,38221815,03-04-2191 13:04,blood sugar diagnostic,6373,10585086504,1,3510,Medical Supplies and DME - Blood Glucose Tests
+10000980,38221815,03-04-2191 13:04,blood sugar diagnostic,6373,10585086504,2,5904,"Medical Supply, FDB Superset"
+10000980,38221815,03-04-2191 13:04,carvedilol,22233,10135063501,1,214,Alpha-Beta Blockers
+10000980,38221815,03-04-2191 13:04,clopidogrel [Plavix],38164,13668014105,1,5795,Platelet Aggregation Inhibitors - Thienopyridine Agents
+10000980,38221815,03-04-2191 13:04,furosemide,8209,10544058430,1,250,Diuretic - Loop
+10000980,38221815,03-04-2191 13:04,insulin NPH and regular human [Humulin 70/30],16311,32849070801,1,6086,Human Insulins - Fixed Combinations
+10000980,38221815,03-04-2191 13:04,lisinopril,392,16590035660,1,224,ACE Inhibitors
+10000980,38221815,03-04-2191 13:04,multivitamin,2532,10003011602,1,701,Multivitamins
+10000980,38221815,03-04-2191 13:04,nitroglycerin [Nitrostat],474,43598043501,1,206,Antianginal - Coronary Vasodilators (Nitrates)
+10000980,38221815,03-04-2191 13:04,ranitidine HCl,11673,10544034460,1,443,Gastric Acid Secretion Reducers - Histamine H2-Receptor Antagonists
+10000980,38221815,03-04-2191 13:04,ReliOn Ultra Thin Plus Lancets,11186,10939033122,1,1158,Medical Supplies and DME - Glucose Monitoring Test Supplies
+10000980,38221815,03-04-2191 13:04,ReliOn Ultra Thin Plus Lancets,11186,10939033122,2,5904,"Medical Supply, FDB Superset"
+10000980,38221815,03-04-2191 13:05,nifedipine,20617,21695090990,1,4609,Calcium Channel Blockers - Dihydropyridines
+10000980,38221815,03-04-2191 13:05,Vitamin D3,64302,13349001022,1,670,Vitamins - D Derivatives
+10000980,39129310,22-05-2191 17:19,acetaminophen,4489,10135012301,1,577,Analgesic or Antipyretic Non-Opioid
+10000980,39129310,22-05-2191 17:19,allopurinol,2535,11289101302,1,2602,Hyperuricemia Therapy - Xanthine Oxidase Inhibitors
+10000980,39129310,22-05-2191 17:19,aspirin,16995,10135017301,1,575,Salicylate Analgesics
+10000980,39129310,22-05-2191 17:19,aspirin,16995,10135017301,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10000980,39129310,22-05-2191 17:19,atorvastatin,45772,10135065305,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10000980,39129310,22-05-2191 17:19,blood sugar diagnostic,6373,10585086504,1,3510,Medical Supplies and DME - Blood Glucose Tests
+10000980,39129310,22-05-2191 17:19,blood sugar diagnostic,6373,10585086504,2,5904,"Medical Supply, FDB Superset"
+10000980,39129310,22-05-2191 17:19,carvedilol,22233,10135063501,1,214,Alpha-Beta Blockers
+10000980,39129310,22-05-2191 17:19,clopidogrel [Plavix],38164,13668014105,1,5795,Platelet Aggregation Inhibitors - Thienopyridine Agents
+10000980,39129310,22-05-2191 17:19,docusate sodium,3009,10135011101,1,414,Laxative - Surfactant
+10000980,39129310,22-05-2191 17:19,furosemide,8208,10544013130,1,250,Diuretic - Loop
+10000980,39129310,22-05-2191 17:19,gabapentin,21413,10135064401,1,6030,Anticonvulsant - GABA Analogs
+10000980,39129310,22-05-2191 17:19,insulin NPH and regular human [Humulin 70/30],16311,32849070801,1,6086,Human Insulins - Fixed Combinations
+10000980,39129310,22-05-2191 17:19,lisinopril,392,16590035660,1,224,ACE Inhibitors
+10000980,39129310,22-05-2191 17:19,multivitamin,2532,10003011602,1,701,Multivitamins
+10000980,39129310,22-05-2191 17:19,nifedipine,12059,10370067701,1,4609,Calcium Channel Blockers - Dihydropyridines
+10000980,39129310,22-05-2191 17:19,nitroglycerin [Nitrostat],474,43598043501,1,206,Antianginal - Coronary Vasodilators (Nitrates)
+10000980,39129310,22-05-2191 17:19,pantoprazole,27462,13668009705,1,445,Gastric Acid Secretion Reducing Agents - Proton Pump Inhibitors (PPIs)
+10000980,39129310,22-05-2191 17:19,polyethylene glycol 3350 [Miralax],41843,10572081002,1,409,Laxative - Saline and Osmotic
+10000980,39129310,22-05-2191 17:19,ReliOn Ultra Thin Plus Lancets,11186,10939033122,1,1158,Medical Supplies and DME - Glucose Monitoring Test Supplies
+10000980,39129310,22-05-2191 17:19,ReliOn Ultra Thin Plus Lancets,11186,10939033122,2,5904,"Medical Supply, FDB Superset"
+10000980,39129310,22-05-2191 17:19,sennosides [Senna-Gen],19964,10135031401,1,411,Laxative - Stimulant
+10000980,39129310,22-05-2191 17:19,warfarin,6562,15330026801,1,806,Anticoagulants - Coumarin
+10001016,33253193,11-10-2171 08:16,albuterol sulfate,5032,21695035016,1,367,Asthma/COPD Therapy - Beta Adrenergic Agents
+10001016,33253193,11-10-2171 08:16,Flovent HFA,21251,49999061401,1,371,Asthma Therapy - Inhaled Corticosteroids (Glucocorticoids)
+10001122,33218129,08-04-2142 09:03,lisinopril,392,16590035660,1,224,ACE Inhibitors
+10001122,33218129,08-04-2142 09:03,metformin,13318,16590031330,1,156,Insulin Response Enhancers - Biguanides
+10001122,33218129,08-04-2142 09:03,trazodone,46241,10544034630,1,2812,Antidepressant - Serotonin-2 Antagonist-Reuptake Inhibitors (SARIs)
+10001122,38942470,24-04-2142 08:11,bisacodyl,2944,10939012533,1,411,Laxative - Stimulant
+10001122,38942470,24-04-2142 08:12,acetaminophen,4473,10327003510,1,577,Analgesic or Antipyretic Non-Opioid
+10001122,38942470,24-04-2142 08:12,Phillips Milk of Magnesia,3026,10939002101,1,409,Laxative - Saline and Osmotic
+10001122,38942470,24-04-2142 08:12,senna,54003,10939080333,1,411,Laxative - Stimulant
+10001122,38942470,24-04-2142 08:13,amlodipine,16927,10135052603,1,4609,Calcium Channel Blockers - Dihydropyridines
+10001122,38942470,24-04-2142 08:13,lisinopril,392,16590035660,1,224,ACE Inhibitors
+10001122,38942470,24-04-2142 08:13,metformin,40974,10544063030,1,156,Insulin Response Enhancers - Biguanides
+10001122,38942470,24-04-2142 08:13,omeprazole,33530,10544034130,1,445,Gastric Acid Secretion Reducing Agents - Proton Pump Inhibitors (PPIs)
+10001122,38942470,24-04-2142 08:14,aspirin,41823,61442050112,1,575,Salicylate Analgesics
+10001122,38942470,24-04-2142 08:14,aspirin,41823,61442050112,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10001122,38942470,24-04-2142 08:14,trazodone,46241,10544034630,1,2812,Antidepressant - Serotonin-2 Antagonist-Reuptake Inhibitors (SARIs)
+10001176,39677610,28-11-2186 23:29,Aspirin,22159,45802064287,1,575,Salicylate Analgesics
+10001176,39677610,28-11-2186 23:29,Aspirin,22159,45802064287,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10001176,39677610,28-11-2186 23:29,Ativan,3757,11845015001,1,523,Antianxiety Agent - Benzodiazepines
+10001176,39677610,28-11-2186 23:29,Ativan,3757,11845015001,2,6615,Benzodiazepines
+10001176,39677610,28-11-2186 23:29,Furosemide,8208,10544013130,1,250,Diuretic - Loop
+10001176,39677610,28-11-2186 23:29,Humalog,27414,54868583600,1,6089,Insulin Analogs - Rapid Acting
+10001176,39677610,28-11-2186 23:29,Lantus,47780,49999099410,1,6094,Insulin Analogs - Long Acting
+10001176,39677610,28-11-2186 23:29,Lexapro,51642,10544022430,1,530,Antidepressant - Selective Serotonin Reuptake Inhibitors (SSRIs)
+10001176,39677610,28-11-2186 23:29,Lisinopril,17266,10544062330,1,224,ACE Inhibitors
+10001176,39677610,28-11-2186 23:29,Metformin,40974,10544063030,1,156,Insulin Response Enhancers - Biguanides
+10001176,39677610,28-11-2186 23:29,Simvastatin,16576,10135050805,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10001176,39677610,28-11-2186 23:29,Stool Softener,3009,10135011101,1,414,Laxative - Surfactant
+10001176,39677610,28-11-2186 23:29,Vicodin,4204,10544031502,1,589,Analgesic Opioid Hydrocodone Combinations
+10001176,39677610,28-11-2186 23:29,Vicodin,4204,10544031502,2,6637,Analgesic Opioid Hydrocodone and Non-Salicylate Combinations
+10001176,39677610,28-11-2186 23:29,Vitamin B-12,2337,10135032963,1,781,"Vitamins - B-12, Cyanocobalamin and derivatives"
+10001217,39300221,29-11-2157 20:42,Mapap (acetaminophen),4489,10135012301,1,577,Analgesic or Antipyretic Non-Opioid
+10001217,39300221,29-11-2157 20:43,ceftriaxone,9161,0,1,13,Cephalosporin Antibiotics - 3rd Generation
+10001217,39300221,29-11-2157 20:43,docusate sodium,3009,10135011101,1,414,Laxative - Surfactant
+10001217,39300221,29-11-2157 20:44,levetiracetam,47077,13668001705,1,6027,Anticonvulsant - Pyrrolidine Derivatives
+10001217,39300221,29-11-2157 20:44,metronidazole,9592,10544093814,1,5878,Antiprotozoal-Antibacterial 1st Generation 2-methyl-5-nitroimidazole
+10001217,39300221,29-11-2157 20:45,oxycodone,24507,10702002301,1,583,Analgesic Opioid Agonists
+10001217,39866888,18-11-2157 18:22,ibuprofen,8349,10544031740,1,3925,NSAID Analgesics (COX Non-Specific) - Propionic Acid Derivatives
+10001336,32309930,04-08-2129 19:31,albuterol sulfate,5032,21695035016,1,367,Asthma/COPD Therapy - Beta Adrenergic Agents
+10001336,32309930,04-08-2129 19:31,Percocet,4222,10544038228,1,3664,Analgesic Opioid Oxycodone Combinations
+10001336,32309930,04-08-2129 19:31,Percocet,4222,10544038228,2,6643,Analgesic Opioid Oxycodone and Non-Salicylate Combinations
+10001338,35880522,27-02-2142 04:49,Axert,47424,10147096101,1,2610,Migraine Therapy - Selective Serotonin Agonists 5-HT(1)
+10001338,35880522,27-02-2142 04:49,B50 Balanced,2068,10135012001,1,3464,B-Complex Vitamins
+10001338,35880522,27-02-2142 04:49,Calcium Citrate,26442,49260012151,1,733,Minerals and Electrolytes - Calcium Replacement
+10001338,35880522,27-02-2142 04:49,Cholecalciferol (Vitamin D3),28465,10432023701,1,670,Vitamins - D Derivatives
+10001338,35880522,27-02-2142 04:49,Fish Oil,36371,12333002502,1,767,Antihyperlipidemic Agents - Dietary Source Combinations
+10001338,35880522,27-02-2142 04:49,Fluticasone,18368,12280027016,1,301,Nasal Corticosteroids
+10001338,35880522,27-02-2142 04:49,Lexapro,50712,10544022530,1,530,Antidepressant - Selective Serotonin Reuptake Inhibitors (SSRIs)
+10001338,35880522,27-02-2142 04:49,lorazepam,3757,11845015001,1,523,Antianxiety Agent - Benzodiazepines
+10001338,35880522,27-02-2142 04:49,lorazepam,3757,11845015001,2,6615,Benzodiazepines
+10001338,35880522,27-02-2142 04:49,Multivitamin,2524,10770012801,1,701,Multivitamins
+10001338,35880522,27-02-2142 04:49,Omeprazole,33530,10544034130,1,445,Gastric Acid Secretion Reducing Agents - Proton Pump Inhibitors (PPIs)
+10001338,35880522,27-02-2142 04:49,oxycodone,4225,10544038156,1,583,Analgesic Opioid Agonists
+10001338,35880522,27-02-2142 04:49,tramadol,23139,10135051901,1,583,Analgesic Opioid Agonists
+10001338,35880522,27-02-2142 04:49,Zantac,16223,16241075702,1,443,Gastric Acid Secretion Reducers - Histamine H2-Receptor Antagonists
+10001338,36472815,18-03-2148 19:09,almotriptan malate [Axert],47424,10147096101,1,2610,Migraine Therapy - Selective Serotonin Agonists 5-HT(1)
+10001338,36472815,18-03-2148 19:09,Calcium Citrate,26442,49260012151,1,733,Minerals and Electrolytes - Calcium Replacement
+10001338,36472815,18-03-2148 19:09,clonazepam,4560,16590005828,1,523,Antianxiety Agent - Benzodiazepines
+10001338,36472815,18-03-2148 19:09,clonazepam,4560,16590005828,2,2683,Anticonvulsant - Benzodiazepines
+10001338,36472815,18-03-2148 19:09,clonazepam,4560,16590005828,3,6615,Benzodiazepines
+10001338,36472815,18-03-2148 19:09,estradiol,65966,42291096208,1,501,Vaginal Estrogens
+10001338,36472815,18-03-2148 19:09,fluticasone,18368,12280027016,1,301,Nasal Corticosteroids
+10001338,36472815,18-03-2148 19:09,Multivitamin,2524,10770012801,1,701,Multivitamins
+10001338,36472815,18-03-2148 19:09,nabumetone,16575,10544027160,1,3931,NSAID Analgesics (COX Non-Specific) - Other
+10001338,36472815,18-03-2148 19:09,pregabalin [Lyrica],57800,12280026490,1,6030,Anticonvulsant - GABA Analogs
+10001338,36472815,18-03-2148 19:09,pregabalin [Lyrica],57800,12280026490,2,6502,Fibromyalgia Agents - GABA Analogs
+10001338,36472815,18-03-2148 19:09,propranolol,5123,10544028260,1,2529,Beta Blockers Non-Cardiac Selective
+10001338,36472815,18-03-2148 19:09,pseudoephedrine HCl [Sudafed 12 Hour],16937,10939046333,1,298,Systemic Sympathomimetic Decongestants
+10001338,36472815,18-03-2148 19:09,tizanidine,27447,10144059215,1,649,Skeletal Muscle Relaxant - Central Muscle Relaxants
+10001338,36472815,18-03-2148 19:09,tramadol,43536,10147090203,1,583,Analgesic Opioid Agonists
+10001338,37474338,16-03-2148 20:33,almotriptan malate [Axert],47424,10147096101,1,2610,Migraine Therapy - Selective Serotonin Agonists 5-HT(1)
+10001338,37474338,16-03-2148 20:33,Calcium Citrate,26442,49260012151,1,733,Minerals and Electrolytes - Calcium Replacement
+10001338,37474338,16-03-2148 20:33,clonazepam,4560,16590005828,1,523,Antianxiety Agent - Benzodiazepines
+10001338,37474338,16-03-2148 20:33,clonazepam,4560,16590005828,2,2683,Anticonvulsant - Benzodiazepines
+10001338,37474338,16-03-2148 20:33,clonazepam,4560,16590005828,3,6615,Benzodiazepines
+10001338,37474338,16-03-2148 20:33,fluticasone,18368,12280027016,1,301,Nasal Corticosteroids
+10001338,37474338,16-03-2148 20:33,nabumetone,16575,10544027160,1,3931,NSAID Analgesics (COX Non-Specific) - Other
+10001338,37474338,16-03-2148 20:33,pregabalin [Lyrica],57800,12280026490,1,6030,Anticonvulsant - GABA Analogs
+10001338,37474338,16-03-2148 20:33,pregabalin [Lyrica],57800,12280026490,2,6502,Fibromyalgia Agents - GABA Analogs
+10001338,37474338,16-03-2148 20:33,propranolol,5123,10544028260,1,2529,Beta Blockers Non-Cardiac Selective
+10001338,37474338,16-03-2148 20:33,pseudoephedrine HCl [Sudafed 12 Hour],16937,10939046333,1,298,Systemic Sympathomimetic Decongestants
+10001338,37474338,16-03-2148 20:33,tizanidine,27447,10144059215,1,649,Skeletal Muscle Relaxant - Central Muscle Relaxants
+10001338,37474338,16-03-2148 20:33,tramadol,43536,10147090203,1,583,Analgesic Opioid Agonists
+10001401,37237892,30-07-2131 15:50,alprazolam [Xanax],3773,16590044720,1,523,Antianxiety Agent - Benzodiazepines
+10001401,37237892,30-07-2131 15:50,alprazolam [Xanax],3773,16590044720,2,6615,Benzodiazepines
+10001401,37237892,30-07-2131 15:50,atorvastatin,29967,10135064910,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10001401,37237892,30-07-2131 15:50,furosemide,8208,10544013130,1,250,Diuretic - Loop
+10001401,37237892,30-07-2131 15:50,levothyroxine,6655,15330019601,1,6081,Thyroid Hormones - Synthetic T4 (Thyroxine)
+10001401,37237892,30-07-2131 15:50,losartan,23382,13107019630,1,225,Angiotensin II Receptor Blockers (ARBs)
+10001401,37237892,30-07-2131 15:50,multivitamin,2532,10003011602,1,701,Multivitamins
+10001401,37607159,30-09-2131 19:56,ascorbic acid (vitamin C) [Acerola C],2156,10006070040,1,667,"Vitamins - C, Ascorbic Acid and Derivatives"
+10001401,37607159,30-09-2131 19:56,atorvastatin,29967,10135064910,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10001401,37607159,30-09-2131 19:56,ciprofloxacin HCl [Cipro],9509,16252051401,1,2740,Fluoroquinolone Antibiotics
+10001401,37607159,30-09-2131 19:56,enoxaparin [Lovenox],19331,35356048110,1,805,Low Molecular Weight Heparins
+10001401,37607159,30-09-2131 19:56,ferrous sulfate [Iron (ferrous sulfate)],1645,10006070015,1,785,Minerals and Electrolytes - Iron
+10001401,37607159,30-09-2131 19:56,levothyroxine,6655,15330019601,1,6081,Thyroid Hormones - Synthetic T4 (Thyroxine)
+10001401,37607159,30-09-2131 19:56,multivitamin,2532,10003011602,1,701,Multivitamins
+10001401,38405263,13-11-2131 17:05,ascorbic acid (vitamin C) [Acerola C],2156,10006070040,1,667,"Vitamins - C, Ascorbic Acid and Derivatives"
+10001401,38405263,13-11-2131 17:05,atorvastatin,29967,10135064910,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10001401,38405263,13-11-2131 17:05,ciprofloxacin HCl [Cipro],9509,16252051401,1,2740,Fluoroquinolone Antibiotics
+10001401,38405263,13-11-2131 17:05,enoxaparin [Lovenox],19331,35356048110,1,805,Low Molecular Weight Heparins
+10001401,38405263,13-11-2131 17:05,ferrous sulfate [Iron (ferrous sulfate)],1645,10006070015,1,785,Minerals and Electrolytes - Iron
+10001401,38405263,13-11-2131 17:05,levothyroxine,6655,15330019601,1,6081,Thyroid Hormones - Synthetic T4 (Thyroxine)
+10001401,38405263,13-11-2131 17:05,multivitamin,2532,10003011602,1,701,Multivitamins
+10001574,32170854,13-08-2153 16:32,albuterol sulfate,28090,21695042308,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001574,32170854,13-08-2153 16:32,valacyclovir,23989,16714069801,1,56,Herpes Antiviral Agent - Purine Analogs
+10001629,34377937,28-07-2175 15:51,Camila,3313,16714007301,1,137,Contraceptive Oral - Progestin
+10001658,35951549,21-11-2177 02:46,EpiPen 2-Pak,16879,21695094701,1,3065,Cardiovascular Sympathomimetic - Anaphylaxis Therapy Single Agents
+10001658,35951549,21-11-2177 02:46,Sprintec (28),13662,16714036001,1,145,Contraceptive Oral - Monophasic
+10001667,33673933,22-08-2173 02:56,losartan,23382,13107019630,1,225,Angiotensin II Receptor Blockers (ARBs)
+10001667,33673933,22-08-2173 02:57,atenolol,5139,10544012730,1,2530,Beta Blockers Cardiac Selective
+10001667,33673933,22-08-2173 02:57,levofloxacin,29928,10544055810,1,2740,Fluoroquinolone Antibiotics
+10001667,33673933,22-08-2173 02:58,digoxin,18,10135053401,1,203,Digitalis Glycosides
+10001667,33673933,22-08-2173 05:13,Eliquis,67642,50090143600,1,6182,Direct Factor Xa Inhibitors
+10001725,33693488,13-12-2113 11:30,albuterol sulfate,5039,12280024125,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001725,33693488,13-12-2113 11:30,albuterol sulfate [ProAir HFA],28090,21695042308,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001725,33693488,13-12-2113 11:30,budesonide-formoterol [Symbicort],62726,54569646600,1,3179,Asthma/COPD Therapy - Beta Adrenergic-Glucocorticoid Combinations
+10001725,33693488,13-12-2113 11:30,cetirizine,17037,10939015644,1,290,Antihistamines - 2nd Generation
+10001725,33693488,13-12-2113 11:30,cetirizine,17037,10939015644,2,3947,Antihistamines - 2nd Generation - Piperazines
+10001725,33693488,13-12-2113 11:30,dextroamphetamine-amphetamine [Adderall XR],50429,35356014830,1,551,CNS Stimulant - Amphetamine Combinations
+10001725,33693488,13-12-2113 11:30,dextroamphetamine-amphetamine [Adderall XR],50429,35356014830,2,561,"Attention Deficit-Hyperactivity (ADHD) Therapy, Stimulant-Type"
+10001725,33693488,13-12-2113 11:30,epinephrine,16879,21695094701,1,3065,Cardiovascular Sympathomimetic - Anaphylaxis Therapy Single Agents
+10001725,33693488,13-12-2113 11:30,hydrocortisone-pramoxine,34347,42192010701,1,932,Anorectal - Hemorrhoidal Rectal Glucocorticoid-Local Anesthetic Comb
+10001725,33693488,13-12-2113 11:30,ipratropium bromide,24456,24208039915,1,304,Nasal Anticholinergics
+10001725,33693488,13-12-2113 11:30,lorazepam [Ativan],3758,11845015101,1,523,Antianxiety Agent - Benzodiazepines
+10001725,33693488,13-12-2113 11:30,lorazepam [Ativan],3758,11845015101,2,6615,Benzodiazepines
+10001725,33693488,13-12-2113 11:30,metformin,16441,10544058960,1,156,Insulin Response Enhancers - Biguanides
+10001725,33693488,13-12-2113 11:30,metolazone,8217,43353089009,1,254,Diuretic - Thiazides and Related
+10001725,33693488,13-12-2113 11:30,nystatin-triamcinolone,48530,12280023915,1,3366,Dermatological - Antifungal-Glucocorticoid Combinations
+10001725,33693488,13-12-2113 11:30,ondansetron HCl,16392,16590046405,1,457,Antiemetic - Selective Serotonin 5-HT3 Antagonists
+10001725,33693488,13-12-2113 11:30,potassium chloride [Klor-Con M20],22346,10544052830,1,5733,"Minerals and Electrolytes - Potassium, Oral"
+10001725,33693488,13-12-2113 11:30,propranolol,5115,17236088501,1,2529,Beta Blockers Non-Cardiac Selective
+10001725,33693488,13-12-2113 11:30,ranitidine HCl,11673,10544034460,1,443,Gastric Acid Secretion Reducers - Histamine H2-Receptor Antagonists
+10001725,33693488,13-12-2113 11:30,spironolactone,6816,16729022701,1,5658,"Diuretic - Aldosterone Receptor Antagonist, Non-selective"
+10001725,33693488,13-12-2113 11:30,spironolactone,6816,16729022701,2,6043,Aldosterone Receptor Antagonists
+10001725,33693488,13-12-2113 11:32,clobetasol,7635,10337016215,1,3326,Dermatological - Glucocorticoid
+10001725,33693488,13-12-2113 11:32,epinephrine [Auvi-Q],16879,21695094701,1,3065,Cardiovascular Sympathomimetic - Anaphylaxis Therapy Single Agents
+10001725,33693488,13-12-2113 11:32,estradiol,23270,52544047208,1,2752,Estrogens
+10001851,32304855,14-03-2125 18:37,Coumadin,6559,15330010801,1,806,Anticoagulants - Coumarin
+10001860,36652782,26-03-2188 23:51,allopurinol,2535,11289101302,1,2602,Hyperuricemia Therapy - Xanthine Oxidase Inhibitors
+10001860,36652782,26-03-2188 23:51,omeprazole,33530,10544034130,1,445,Gastric Acid Secretion Reducing Agents - Proton Pump Inhibitors (PPIs)
+10001860,36652782,26-03-2188 23:51,Tricor,61200,12280032815,1,265,Antihyperlipidemic - Fibric Acid Derivatives
+10001860,36652782,26-03-2188 23:52,Asacol HD,53882,60687026425,1,3013,Inflammatory Bowel Agent - Aminosalicylates and Related Agents
+10001860,36652782,26-03-2188 23:52,Vitamin D2,2169,17236064401,1,670,Vitamins - D Derivatives
+10001860,36652782,26-03-2188 23:52,warfarin,6559,15330010801,1,806,Anticoagulants - Coumarin
+10001860,36652782,26-03-2188 23:53,Centrum Silver,48094,11822228070,1,727,Geriatric Vitamins
+10001877,37038627,30-01-2151 22:41,allopurinol,2535,11289101302,1,2602,Hyperuricemia Therapy - Xanthine Oxidase Inhibitors
+10001877,37038627,30-01-2151 22:41,glipiZIDE,43463,21695096730,1,2578,Antihyperglycemic - Sulfonylurea Derivatives
+10001877,37038627,30-01-2151 22:41,isosorbide dinitrate,511,10876032201,1,206,Antianginal - Coronary Vasodilators (Nitrates)
+10001877,37038627,30-01-2151 22:41,lisinopril,17266,10544062330,1,224,ACE Inhibitors
+10001877,37038627,30-01-2151 22:41,metoprolol succinate,47586,16714085201,1,2530,Beta Blockers Cardiac Selective
+10001877,37038627,30-01-2151 22:41,Namenda,32492,12280028460,1,5757,Alzheimer's Disease Therapy - NMDA Receptor Antagonists
+10001877,37038627,30-01-2151 22:41,Namenda Titration Pak,53325,456320014,1,5757,Alzheimer's Disease Therapy - NMDA Receptor Antagonists
+10001877,37038627,30-01-2151 22:41,simvastatin,16576,10135050805,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10001877,37038627,30-01-2151 22:41,torsemide,21406,31722052901,1,250,Diuretic - Loop
+10001877,37038627,30-01-2151 22:41,warfarin,14198,15330010001,1,806,Anticoagulants - Coumarin
+10001884,31306678,19-10-2130 14:38,acetaminophen,4489,10135012301,1,577,Analgesic or Antipyretic Non-Opioid
+10001884,31306678,19-10-2130 14:38,albuterol sulfate,48698,49502069203,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,31306678,19-10-2130 14:38,albuterol sulfate [ProAir HFA],28090,21695042308,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,31306678,19-10-2130 14:38,amiodarone,266,13107005605,1,2734,Antiarrhythmic - Class III
+10001884,31306678,19-10-2130 14:38,Aspirin,16995,10135017301,1,575,Salicylate Analgesics
+10001884,31306678,19-10-2130 14:38,Aspirin,16995,10135017301,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10001884,31306678,19-10-2130 14:38,atorvastatin,29967,10135064910,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10001884,31306678,19-10-2130 14:38,calcium citrate-vitamin D3 [Calcium Citrate +],44491,10939028933,1,6143,Minerals and Electrolytes - Calcium Replacement/Vitamin D Combinations
+10001884,31306678,19-10-2130 14:38,Centrum Silver,48094,11822228070,1,727,Geriatric Vitamins
+10001884,31306678,19-10-2130 14:38,clotrimazole [Gyne-Lotrimin],13245,10939057833,1,3106,Vaginal Antifungal - Imidazoles
+10001884,31306678,19-10-2130 14:38,codeine-guaifenesin,45669,16571030216,1,5686,Opioid Antitussive-Expectorant Combinations
+10001884,31306678,19-10-2130 14:38,cod liver oil,2188,10712042010,1,701,Multivitamins
+10001884,31306678,19-10-2130 14:38,diltiazem HCl,16570,10370083005,1,4610,Calcium Channel Blockers - Benzothiazepines
+10001884,31306678,19-10-2130 14:38,dorzolamide,23513,24208048510,1,873,Ophthalmic - Carbonic Anhydrase Inhibitors
+10001884,31306678,19-10-2130 14:38,fluticasone,18368,12280027016,1,301,Nasal Corticosteroids
+10001884,31306678,19-10-2130 14:38,fluticasone-salmeterol [Advair Diskus],43367,21695019601,1,3179,Asthma/COPD Therapy - Beta Adrenergic-Glucocorticoid Combinations
+10001884,31306678,19-10-2130 14:38,hydrochlorothiazide,8183,10135013510,1,254,Diuretic - Thiazides and Related
+10001884,31306678,19-10-2130 14:38,ipratropium bromide,21700,12280009430,1,6460,"Asthma/COPD - Anticholinergic Agents, Inhaled Short Acting"
+10001884,31306678,19-10-2130 14:38,isosorbide mononitrate,23474,13668010601,1,206,Antianginal - Coronary Vasodilators (Nitrates)
+10001884,31306678,19-10-2130 14:38,latanoprost,27370,17478062512,1,855,"Ophthalmic-Intraocular Pressure Reducing Agents, Prostaglandin Analogs"
+10001884,31306678,19-10-2130 14:38,lorazepam,3757,11845015001,1,523,Antianxiety Agent - Benzodiazepines
+10001884,31306678,19-10-2130 14:38,lorazepam,3757,11845015001,2,6615,Benzodiazepines
+10001884,31306678,19-10-2130 14:38,prednisone,6753,10544091330,1,2750,Glucocorticoids
+10001884,31306678,19-10-2130 14:38,ranitidine HCl,11674,10544036030,1,443,Gastric Acid Secretion Reducers - Histamine H2-Receptor Antagonists
+10001884,31306678,19-10-2130 14:38,theophylline,93,11845036001,1,370,Asthma Therapy - Xanthines
+10001884,31306678,19-10-2130 14:38,tiotropium bromide [Spiriva with HandiHaler],50714,35356021530,1,6461,"Asthma/COPD - Anticholinergic Agents, Inhaled Long Acting"
+10001884,31306678,19-10-2130 14:38,tramadol,23139,10135051901,1,583,Analgesic Opioid Agonists
+10001884,31742950,06-12-2130 18:26,acetaminophen,4489,10135012301,1,577,Analgesic or Antipyretic Non-Opioid
+10001884,31742950,06-12-2130 18:26,albuterol sulfate,48698,49502069203,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,31742950,06-12-2130 18:26,albuterol sulfate [ProAir HFA],28090,21695042308,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,31742950,06-12-2130 18:26,Aspirin,16995,10135017301,1,575,Salicylate Analgesics
+10001884,31742950,06-12-2130 18:26,Aspirin,16995,10135017301,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10001884,31742950,06-12-2130 18:26,atorvastatin,29967,10135064910,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10001884,31742950,06-12-2130 18:26,calcium citrate-vitamin D3 [Calcium Citrate +],44491,10939028933,1,6143,Minerals and Electrolytes - Calcium Replacement/Vitamin D Combinations
+10001884,31742950,06-12-2130 18:26,Centrum Silver,48094,11822228070,1,727,Geriatric Vitamins
+10001884,31742950,06-12-2130 18:26,clotrimazole [Gyne-Lotrimin],13245,10939057833,1,3106,Vaginal Antifungal - Imidazoles
+10001884,31742950,06-12-2130 18:26,codeine-guaifenesin,45669,16571030216,1,5686,Opioid Antitussive-Expectorant Combinations
+10001884,31742950,06-12-2130 18:26,cod liver oil,2188,10712042010,1,701,Multivitamins
+10001884,31742950,06-12-2130 18:26,diltiazem HCl,16571,10370083105,1,4610,Calcium Channel Blockers - Benzothiazepines
+10001884,31742950,06-12-2130 18:26,docusate sodium [Colace],3009,10135011101,1,414,Laxative - Surfactant
+10001884,31742950,06-12-2130 18:26,dorzolamide,23513,24208048510,1,873,Ophthalmic - Carbonic Anhydrase Inhibitors
+10001884,31742950,06-12-2130 18:26,ferrous sulfate,1645,10006070015,1,785,Minerals and Electrolytes - Iron
+10001884,31742950,06-12-2130 18:26,fluticasone,18368,12280027016,1,301,Nasal Corticosteroids
+10001884,31742950,06-12-2130 18:26,fluticasone-salmeterol [Advair Diskus],43367,21695019601,1,3179,Asthma/COPD Therapy - Beta Adrenergic-Glucocorticoid Combinations
+10001884,31742950,06-12-2130 18:26,hydrochlorothiazide,8183,10135013510,1,254,Diuretic - Thiazides and Related
+10001884,31742950,06-12-2130 18:26,ipratropium bromide,21700,12280009430,1,6460,"Asthma/COPD - Anticholinergic Agents, Inhaled Short Acting"
+10001884,31742950,06-12-2130 18:26,isosorbide mononitrate,23474,13668010601,1,206,Antianginal - Coronary Vasodilators (Nitrates)
+10001884,31742950,06-12-2130 18:26,latanoprost,27370,17478062512,1,855,"Ophthalmic-Intraocular Pressure Reducing Agents, Prostaglandin Analogs"
+10001884,31742950,06-12-2130 18:26,lorazepam,3757,11845015001,1,523,Antianxiety Agent - Benzodiazepines
+10001884,31742950,06-12-2130 18:26,lorazepam,3757,11845015001,2,6615,Benzodiazepines
+10001884,31742950,06-12-2130 18:26,prednisone,6753,10544091330,1,2750,Glucocorticoids
+10001884,31742950,06-12-2130 18:26,ranitidine HCl,11674,10544036030,1,443,Gastric Acid Secretion Reducers - Histamine H2-Receptor Antagonists
+10001884,31742950,06-12-2130 18:26,theophylline,93,11845036001,1,370,Asthma Therapy - Xanthines
+10001884,31742950,06-12-2130 18:26,tiotropium bromide [Spiriva with HandiHaler],50714,35356021530,1,6461,"Asthma/COPD - Anticholinergic Agents, Inhaled Long Acting"
+10001884,33281437,03-11-2126 21:04,acetaminophen-codeine,4165,10544030130,1,587,Analgesic Opioid Codeine Combinations
+10001884,33281437,03-11-2126 21:04,albuterol sulfate,48698,49502069203,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,33281437,03-11-2126 21:04,amoxicillin,8996,10544054615,1,3,Aminopenicillin Antibiotic
+10001884,33281437,03-11-2126 21:04,Aspirin,16995,10135017301,1,575,Salicylate Analgesics
+10001884,33281437,03-11-2126 21:04,Aspirin,16995,10135017301,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10001884,33281437,03-11-2126 21:04,Calcium Citrate +,44491,10939028933,1,6143,Minerals and Electrolytes - Calcium Replacement/Vitamin D Combinations
+10001884,33281437,03-11-2126 21:04,Centrum Silver,48094,11822228070,1,727,Geriatric Vitamins
+10001884,33281437,03-11-2126 21:04,cod liver oil,2188,10712042010,1,701,Multivitamins
+10001884,33281437,03-11-2126 21:04,diltiazem HCl,16570,10370083005,1,4610,Calcium Channel Blockers - Benzothiazepines
+10001884,33281437,03-11-2126 21:04,fluticasone,18368,12280027016,1,301,Nasal Corticosteroids
+10001884,33281437,03-11-2126 21:04,hydrochlorothiazide,8183,10135013510,1,254,Diuretic - Thiazides and Related
+10001884,33281437,03-11-2126 21:04,ibuprofen,8349,10544031740,1,3925,NSAID Analgesics (COX Non-Specific) - Propionic Acid Derivatives
+10001884,33281437,03-11-2126 21:04,isosorbide mononitrate,23474,13668010601,1,206,Antianginal - Coronary Vasodilators (Nitrates)
+10001884,33281437,03-11-2126 21:04,ketorolac,16404,10544033812,1,3931,NSAID Analgesics (COX Non-Specific) - Other
+10001884,33281437,03-11-2126 21:04,omeprazole,33530,10544034130,1,445,Gastric Acid Secretion Reducing Agents - Proton Pump Inhibitors (PPIs)
+10001884,33281437,03-11-2126 21:04,ProAir HFA,28090,21695042308,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,33281437,03-11-2126 21:04,Spiriva with HandiHaler,50714,35356021530,1,6461,"Asthma/COPD - Anticholinergic Agents, Inhaled Long Acting"
+10001884,33281437,03-11-2126 21:04,Symbicort,62726,54569646600,1,3179,Asthma/COPD Therapy - Beta Adrenergic-Glucocorticoid Combinations
+10001884,33281437,03-11-2126 21:04,theophylline,93,11845036001,1,370,Asthma Therapy - Xanthines
+10001884,33281437,03-11-2126 21:04,tramadol,23139,10135051901,1,583,Analgesic Opioid Agonists
+10001884,33281437,03-11-2126 21:04,valacyclovir,30607,10544093704,1,56,Herpes Antiviral Agent - Purine Analogs
+10001884,33281437,03-11-2126 21:04,zafirlukast,27962,49884001102,1,374,Asthma Therapy - Leukotriene Receptor Antagonists
+10001884,33281437,03-11-2126 21:04,Zocor,16578,10135051005,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10001884,33478776,23-12-2130 16:06,acetaminophen,4489,10135012301,1,577,Analgesic or Antipyretic Non-Opioid
+10001884,33478776,23-12-2130 16:06,albuterol sulfate,48698,49502069203,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,33478776,23-12-2130 16:06,albuterol sulfate [ProAir HFA],28090,21695042308,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,33478776,23-12-2130 16:06,Aspirin,16995,10135017301,1,575,Salicylate Analgesics
+10001884,33478776,23-12-2130 16:06,Aspirin,16995,10135017301,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10001884,33478776,23-12-2130 16:06,atorvastatin,29967,10135064910,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10001884,33478776,23-12-2130 16:06,calcium citrate-vitamin D3 [Calcium Citrate +],44491,10939028933,1,6143,Minerals and Electrolytes - Calcium Replacement/Vitamin D Combinations
+10001884,33478776,23-12-2130 16:06,Centrum Silver,48094,11822228070,1,727,Geriatric Vitamins
+10001884,33478776,23-12-2130 16:06,clotrimazole [Gyne-Lotrimin],13245,10939057833,1,3106,Vaginal Antifungal - Imidazoles
+10001884,33478776,23-12-2130 16:06,codeine-guaifenesin,45669,16571030216,1,5686,Opioid Antitussive-Expectorant Combinations
+10001884,33478776,23-12-2130 16:06,diltiazem HCl,16571,10370083105,1,4610,Calcium Channel Blockers - Benzothiazepines
+10001884,33478776,23-12-2130 16:06,docusate sodium [Colace],3009,10135011101,1,414,Laxative - Surfactant
+10001884,33478776,23-12-2130 16:06,dorzolamide,23513,24208048510,1,873,Ophthalmic - Carbonic Anhydrase Inhibitors
+10001884,33478776,23-12-2130 16:06,ferrous sulfate,1645,10006070015,1,785,Minerals and Electrolytes - Iron
+10001884,33478776,23-12-2130 16:06,fluticasone,18368,12280027016,1,301,Nasal Corticosteroids
+10001884,33478776,23-12-2130 16:06,fluticasone-salmeterol [Advair Diskus],43368,21695019701,1,3179,Asthma/COPD Therapy - Beta Adrenergic-Glucocorticoid Combinations
+10001884,33478776,23-12-2130 16:06,hydrochlorothiazide,8183,10135013510,1,254,Diuretic - Thiazides and Related
+10001884,33478776,23-12-2130 16:06,ipratropium bromide,21700,12280009430,1,6460,"Asthma/COPD - Anticholinergic Agents, Inhaled Short Acting"
+10001884,33478776,23-12-2130 16:06,isosorbide mononitrate,23474,13668010601,1,206,Antianginal - Coronary Vasodilators (Nitrates)
+10001884,33478776,23-12-2130 16:06,latanoprost,27370,17478062512,1,855,"Ophthalmic-Intraocular Pressure Reducing Agents, Prostaglandin Analogs"
+10001884,33478776,23-12-2130 16:06,lorazepam,3757,11845015001,1,523,Antianxiety Agent - Benzodiazepines
+10001884,33478776,23-12-2130 16:06,lorazepam,3757,11845015001,2,6615,Benzodiazepines
+10001884,33478776,23-12-2130 16:06,prednisone,6753,10544091330,1,2750,Glucocorticoids
+10001884,33478776,23-12-2130 16:06,ranitidine HCl,11674,10544036030,1,443,Gastric Acid Secretion Reducers - Histamine H2-Receptor Antagonists
+10001884,33478776,23-12-2130 16:06,theophylline,93,11845036001,1,370,Asthma Therapy - Xanthines
+10001884,33478776,23-12-2130 16:06,tiotropium bromide [Spiriva with HandiHaler],50714,35356021530,1,6461,"Asthma/COPD - Anticholinergic Agents, Inhaled Long Acting"
+10001884,34226385,19-11-2130 14:38,acetaminophen,4489,10135012301,1,577,Analgesic or Antipyretic Non-Opioid
+10001884,34226385,19-11-2130 14:38,albuterol sulfate,48698,49502069203,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,34226385,19-11-2130 14:38,albuterol sulfate [ProAir HFA],28090,21695042308,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,34226385,19-11-2130 14:38,Aspirin,16995,10135017301,1,575,Salicylate Analgesics
+10001884,34226385,19-11-2130 14:38,Aspirin,16995,10135017301,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10001884,34226385,19-11-2130 14:38,atorvastatin,29967,10135064910,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10001884,34226385,19-11-2130 14:38,calcium citrate-vitamin D3 [Calcium Citrate +],44491,10939028933,1,6143,Minerals and Electrolytes - Calcium Replacement/Vitamin D Combinations
+10001884,34226385,19-11-2130 14:38,Centrum Silver,48094,11822228070,1,727,Geriatric Vitamins
+10001884,34226385,19-11-2130 14:38,clotrimazole [Gyne-Lotrimin],13245,10939057833,1,3106,Vaginal Antifungal - Imidazoles
+10001884,34226385,19-11-2130 14:38,codeine-guaifenesin,45669,16571030216,1,5686,Opioid Antitussive-Expectorant Combinations
+10001884,34226385,19-11-2130 14:38,cod liver oil,2188,10712042010,1,701,Multivitamins
+10001884,34226385,19-11-2130 14:38,diltiazem HCl,16571,10370083105,1,4610,Calcium Channel Blockers - Benzothiazepines
+10001884,34226385,19-11-2130 14:38,docusate sodium [Colace],3009,10135011101,1,414,Laxative - Surfactant
+10001884,34226385,19-11-2130 14:38,dorzolamide,23513,24208048510,1,873,Ophthalmic - Carbonic Anhydrase Inhibitors
+10001884,34226385,19-11-2130 14:38,ferrous sulfate,1645,10006070015,1,785,Minerals and Electrolytes - Iron
+10001884,34226385,19-11-2130 14:38,fluticasone,18368,12280027016,1,301,Nasal Corticosteroids
+10001884,34226385,19-11-2130 14:38,fluticasone-salmeterol [Advair Diskus],43367,21695019601,1,3179,Asthma/COPD Therapy - Beta Adrenergic-Glucocorticoid Combinations
+10001884,34226385,19-11-2130 14:38,hydrochlorothiazide,8183,10135013510,1,254,Diuretic - Thiazides and Related
+10001884,34226385,19-11-2130 14:38,ipratropium bromide,21700,12280009430,1,6460,"Asthma/COPD - Anticholinergic Agents, Inhaled Short Acting"
+10001884,34226385,19-11-2130 14:38,isosorbide mononitrate,23474,13668010601,1,206,Antianginal - Coronary Vasodilators (Nitrates)
+10001884,34226385,19-11-2130 14:38,latanoprost,27370,17478062512,1,855,"Ophthalmic-Intraocular Pressure Reducing Agents, Prostaglandin Analogs"
+10001884,34226385,19-11-2130 14:38,lorazepam,3757,11845015001,1,523,Antianxiety Agent - Benzodiazepines
+10001884,34226385,19-11-2130 14:38,lorazepam,3757,11845015001,2,6615,Benzodiazepines
+10001884,34226385,19-11-2130 14:38,prednisone,6753,10544091330,1,2750,Glucocorticoids
+10001884,34226385,19-11-2130 14:38,ranitidine HCl,11674,10544036030,1,443,Gastric Acid Secretion Reducers - Histamine H2-Receptor Antagonists
+10001884,34226385,19-11-2130 14:38,theophylline,93,11845036001,1,370,Asthma Therapy - Xanthines
+10001884,34226385,19-11-2130 14:38,tiotropium bromide [Spiriva with HandiHaler],50714,35356021530,1,6461,"Asthma/COPD - Anticholinergic Agents, Inhaled Long Acting"
+10001884,34719194,07-01-2131 16:41,acetaminophen,4489,10135012301,1,577,Analgesic or Antipyretic Non-Opioid
+10001884,34719194,07-01-2131 16:41,albuterol sulfate,48698,49502069203,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,34719194,07-01-2131 16:41,albuterol sulfate [ProAir HFA],28090,21695042308,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,34719194,07-01-2131 16:41,Aspirin,16995,10135017301,1,575,Salicylate Analgesics
+10001884,34719194,07-01-2131 16:41,Aspirin,16995,10135017301,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10001884,34719194,07-01-2131 16:41,atorvastatin,29967,10135064910,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10001884,34719194,07-01-2131 16:41,calcium citrate-vitamin D3 [Calcium Citrate +],44491,10939028933,1,6143,Minerals and Electrolytes - Calcium Replacement/Vitamin D Combinations
+10001884,34719194,07-01-2131 16:41,Centrum Silver,48094,11822228070,1,727,Geriatric Vitamins
+10001884,34719194,07-01-2131 16:41,clotrimazole [Gyne-Lotrimin],13245,10939057833,1,3106,Vaginal Antifungal - Imidazoles
+10001884,34719194,07-01-2131 16:41,codeine-guaifenesin,45669,16571030216,1,5686,Opioid Antitussive-Expectorant Combinations
+10001884,34719194,07-01-2131 16:41,cod liver oil,2188,10712042010,1,701,Multivitamins
+10001884,34719194,07-01-2131 16:41,diltiazem HCl,16571,10370083105,1,4610,Calcium Channel Blockers - Benzothiazepines
+10001884,34719194,07-01-2131 16:41,docusate sodium [Colace],3009,10135011101,1,414,Laxative - Surfactant
+10001884,34719194,07-01-2131 16:41,dorzolamide,23513,24208048510,1,873,Ophthalmic - Carbonic Anhydrase Inhibitors
+10001884,34719194,07-01-2131 16:41,ferrous sulfate,1645,10006070015,1,785,Minerals and Electrolytes - Iron
+10001884,34719194,07-01-2131 16:41,fluticasone,18368,12280027016,1,301,Nasal Corticosteroids
+10001884,34719194,07-01-2131 16:41,fluticasone-salmeterol [Advair Diskus],43368,21695019701,1,3179,Asthma/COPD Therapy - Beta Adrenergic-Glucocorticoid Combinations
+10001884,34719194,07-01-2131 16:41,hydrochlorothiazide,8183,10135013510,1,254,Diuretic - Thiazides and Related
+10001884,34719194,07-01-2131 16:41,ipratropium bromide,21700,12280009430,1,6460,"Asthma/COPD - Anticholinergic Agents, Inhaled Short Acting"
+10001884,34719194,07-01-2131 16:41,isosorbide mononitrate,23474,13668010601,1,206,Antianginal - Coronary Vasodilators (Nitrates)
+10001884,34719194,07-01-2131 16:41,latanoprost,27370,17478062512,1,855,"Ophthalmic-Intraocular Pressure Reducing Agents, Prostaglandin Analogs"
+10001884,34719194,07-01-2131 16:41,lorazepam,3757,11845015001,1,523,Antianxiety Agent - Benzodiazepines
+10001884,34719194,07-01-2131 16:41,lorazepam,3757,11845015001,2,6615,Benzodiazepines
+10001884,34719194,07-01-2131 16:41,prednisone,6753,10544091330,1,2750,Glucocorticoids
+10001884,34719194,07-01-2131 16:41,ranitidine HCl,11674,10544036030,1,443,Gastric Acid Secretion Reducers - Histamine H2-Receptor Antagonists
+10001884,34719194,07-01-2131 16:41,theophylline,93,11845036001,1,370,Asthma Therapy - Xanthines
+10001884,34719194,07-01-2131 16:41,tiotropium bromide [Spiriva with HandiHaler],50714,35356021530,1,6461,"Asthma/COPD - Anticholinergic Agents, Inhaled Long Acting"
+10001884,35217179,08-10-2130 15:48,acetaminophen,4489,10135012301,1,577,Analgesic or Antipyretic Non-Opioid
+10001884,35217179,08-10-2130 15:48,albuterol sulfate,48698,49502069203,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,35217179,08-10-2130 15:48,albuterol sulfate [ProAir HFA],28090,21695042308,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,35217179,08-10-2130 15:48,amiodarone,266,13107005605,1,2734,Antiarrhythmic - Class III
+10001884,35217179,08-10-2130 15:48,Aspirin,16995,10135017301,1,575,Salicylate Analgesics
+10001884,35217179,08-10-2130 15:48,Aspirin,16995,10135017301,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10001884,35217179,08-10-2130 15:48,atorvastatin,29967,10135064910,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10001884,35217179,08-10-2130 15:48,calcium citrate-vitamin D3 [Calcium Citrate +],44491,10939028933,1,6143,Minerals and Electrolytes - Calcium Replacement/Vitamin D Combinations
+10001884,35217179,08-10-2130 15:48,Centrum Silver,48094,11822228070,1,727,Geriatric Vitamins
+10001884,35217179,08-10-2130 15:48,clotrimazole [Gyne-Lotrimin],13245,10939057833,1,3106,Vaginal Antifungal - Imidazoles
+10001884,35217179,08-10-2130 15:48,codeine-guaifenesin,45669,16571030216,1,5686,Opioid Antitussive-Expectorant Combinations
+10001884,35217179,08-10-2130 15:48,cod liver oil,2188,10712042010,1,701,Multivitamins
+10001884,35217179,08-10-2130 15:48,diltiazem HCl,16570,10370083005,1,4610,Calcium Channel Blockers - Benzothiazepines
+10001884,35217179,08-10-2130 15:48,dorzolamide,23513,24208048510,1,873,Ophthalmic - Carbonic Anhydrase Inhibitors
+10001884,35217179,08-10-2130 15:48,fluticasone,18368,12280027016,1,301,Nasal Corticosteroids
+10001884,35217179,08-10-2130 15:48,fluticasone-salmeterol [Advair Diskus],43367,21695019601,1,3179,Asthma/COPD Therapy - Beta Adrenergic-Glucocorticoid Combinations
+10001884,35217179,08-10-2130 15:48,hydrochlorothiazide,8183,10135013510,1,254,Diuretic - Thiazides and Related
+10001884,35217179,08-10-2130 15:48,isosorbide mononitrate,23474,13668010601,1,206,Antianginal - Coronary Vasodilators (Nitrates)
+10001884,35217179,08-10-2130 15:48,latanoprost,27370,17478062512,1,855,"Ophthalmic-Intraocular Pressure Reducing Agents, Prostaglandin Analogs"
+10001884,35217179,08-10-2130 15:48,lorazepam,3757,11845015001,1,523,Antianxiety Agent - Benzodiazepines
+10001884,35217179,08-10-2130 15:48,lorazepam,3757,11845015001,2,6615,Benzodiazepines
+10001884,35217179,08-10-2130 15:48,prednisone,6753,10544091330,1,2750,Glucocorticoids
+10001884,35217179,08-10-2130 15:48,ranitidine HCl,11674,10544036030,1,443,Gastric Acid Secretion Reducers - Histamine H2-Receptor Antagonists
+10001884,35217179,08-10-2130 15:48,theophylline,93,11845036001,1,370,Asthma Therapy - Xanthines
+10001884,35217179,08-10-2130 15:48,tiotropium bromide [Spiriva with HandiHaler],50714,35356021530,1,6461,"Asthma/COPD - Anticholinergic Agents, Inhaled Long Acting"
+10001884,35217179,08-10-2130 15:48,tramadol,23139,10135051901,1,583,Analgesic Opioid Agonists
+10001884,35329716,27-12-2130 18:07,acetaminophen,4489,10135012301,1,577,Analgesic or Antipyretic Non-Opioid
+10001884,35329716,27-12-2130 18:07,albuterol sulfate,48698,49502069203,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,35329716,27-12-2130 18:07,albuterol sulfate [ProAir HFA],28090,21695042308,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,35329716,27-12-2130 18:07,Aspirin,16995,10135017301,1,575,Salicylate Analgesics
+10001884,35329716,27-12-2130 18:07,Aspirin,16995,10135017301,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10001884,35329716,27-12-2130 18:07,atorvastatin,29967,10135064910,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10001884,35329716,27-12-2130 18:07,calcium citrate-vitamin D3 [Calcium Citrate +],44491,10939028933,1,6143,Minerals and Electrolytes - Calcium Replacement/Vitamin D Combinations
+10001884,35329716,27-12-2130 18:07,Centrum Silver,48094,11822228070,1,727,Geriatric Vitamins
+10001884,35329716,27-12-2130 18:07,clotrimazole [Gyne-Lotrimin],13245,10939057833,1,3106,Vaginal Antifungal - Imidazoles
+10001884,35329716,27-12-2130 18:07,codeine-guaifenesin,45669,16571030216,1,5686,Opioid Antitussive-Expectorant Combinations
+10001884,35329716,27-12-2130 18:07,cod liver oil,2188,10712042010,1,701,Multivitamins
+10001884,35329716,27-12-2130 18:07,diltiazem HCl,16571,10370083105,1,4610,Calcium Channel Blockers - Benzothiazepines
+10001884,35329716,27-12-2130 18:07,docusate sodium [Colace],3009,10135011101,1,414,Laxative - Surfactant
+10001884,35329716,27-12-2130 18:07,dorzolamide,23513,24208048510,1,873,Ophthalmic - Carbonic Anhydrase Inhibitors
+10001884,35329716,27-12-2130 18:07,ferrous sulfate,1645,10006070015,1,785,Minerals and Electrolytes - Iron
+10001884,35329716,27-12-2130 18:07,fluticasone,18368,12280027016,1,301,Nasal Corticosteroids
+10001884,35329716,27-12-2130 18:07,fluticasone-salmeterol [Advair Diskus],43368,21695019701,1,3179,Asthma/COPD Therapy - Beta Adrenergic-Glucocorticoid Combinations
+10001884,35329716,27-12-2130 18:07,hydrochlorothiazide,8183,10135013510,1,254,Diuretic - Thiazides and Related
+10001884,35329716,27-12-2130 18:07,ipratropium bromide,21700,12280009430,1,6460,"Asthma/COPD - Anticholinergic Agents, Inhaled Short Acting"
+10001884,35329716,27-12-2130 18:07,isosorbide mononitrate,23474,13668010601,1,206,Antianginal - Coronary Vasodilators (Nitrates)
+10001884,35329716,27-12-2130 18:07,latanoprost,27370,17478062512,1,855,"Ophthalmic-Intraocular Pressure Reducing Agents, Prostaglandin Analogs"
+10001884,35329716,27-12-2130 18:07,lorazepam,3757,11845015001,1,523,Antianxiety Agent - Benzodiazepines
+10001884,35329716,27-12-2130 18:07,lorazepam,3757,11845015001,2,6615,Benzodiazepines
+10001884,35329716,27-12-2130 18:07,prednisone,6753,10544091330,1,2750,Glucocorticoids
+10001884,35329716,27-12-2130 18:07,ranitidine HCl,11674,10544036030,1,443,Gastric Acid Secretion Reducers - Histamine H2-Receptor Antagonists
+10001884,35329716,27-12-2130 18:07,theophylline,93,11845036001,1,370,Asthma Therapy - Xanthines
+10001884,35329716,27-12-2130 18:07,tiotropium bromide [Spiriva with HandiHaler],50714,35356021530,1,6461,"Asthma/COPD - Anticholinergic Agents, Inhaled Long Acting"
+10001884,36086547,08-04-2130 18:25,acetaminophen,4489,10135012301,1,577,Analgesic or Antipyretic Non-Opioid
+10001884,36086547,08-04-2130 18:25,albuterol sulfate,48698,49502069203,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,36086547,08-04-2130 18:25,albuterol sulfate [ProAir HFA],28090,21695042308,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,36086547,08-04-2130 18:25,Aspirin,16995,10135017301,1,575,Salicylate Analgesics
+10001884,36086547,08-04-2130 18:25,Aspirin,16995,10135017301,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10001884,36086547,08-04-2130 18:25,atorvastatin,29967,10135064910,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10001884,36086547,08-04-2130 18:25,calcium citrate-vitamin D3 [Calcium Citrate +],44491,10939028933,1,6143,Minerals and Electrolytes - Calcium Replacement/Vitamin D Combinations
+10001884,36086547,08-04-2130 18:25,Centrum Silver,48094,11822228070,1,727,Geriatric Vitamins
+10001884,36086547,08-04-2130 18:25,clopidogrel,38164,13668014105,1,5795,Platelet Aggregation Inhibitors - Thienopyridine Agents
+10001884,36086547,08-04-2130 18:25,codeine-guaifenesin,45669,16571030216,1,5686,Opioid Antitussive-Expectorant Combinations
+10001884,36086547,08-04-2130 18:25,cod liver oil,2188,10712042010,1,701,Multivitamins
+10001884,36086547,08-04-2130 18:25,diltiazem HCl,16570,10370083005,1,4610,Calcium Channel Blockers - Benzothiazepines
+10001884,36086547,08-04-2130 18:25,fluticasone,18368,12280027016,1,301,Nasal Corticosteroids
+10001884,36086547,08-04-2130 18:25,fluticasone-salmeterol [Advair Diskus],43367,21695019601,1,3179,Asthma/COPD Therapy - Beta Adrenergic-Glucocorticoid Combinations
+10001884,36086547,08-04-2130 18:25,hydrochlorothiazide,8183,10135013510,1,254,Diuretic - Thiazides and Related
+10001884,36086547,08-04-2130 18:25,isosorbide mononitrate,23474,13668010601,1,206,Antianginal - Coronary Vasodilators (Nitrates)
+10001884,36086547,08-04-2130 18:25,latanoprost,27370,17478062512,1,855,"Ophthalmic-Intraocular Pressure Reducing Agents, Prostaglandin Analogs"
+10001884,36086547,08-04-2130 18:25,lorazepam,3757,11845015001,1,523,Antianxiety Agent - Benzodiazepines
+10001884,36086547,08-04-2130 18:25,lorazepam,3757,11845015001,2,6615,Benzodiazepines
+10001884,36086547,08-04-2130 18:25,ranitidine HCl,11674,10544036030,1,443,Gastric Acid Secretion Reducers - Histamine H2-Receptor Antagonists
+10001884,36086547,08-04-2130 18:25,theophylline,93,11845036001,1,370,Asthma Therapy - Xanthines
+10001884,36086547,08-04-2130 18:25,tiotropium bromide [Spiriva with HandiHaler],50714,35356021530,1,6461,"Asthma/COPD - Anticholinergic Agents, Inhaled Long Acting"
+10001884,36086547,08-04-2130 18:25,tramadol,23139,10135051901,1,583,Analgesic Opioid Agonists
+10001884,37398076,24-07-2127 16:21,acetaminophen,4489,10135012301,1,577,Analgesic or Antipyretic Non-Opioid
+10001884,37398076,24-07-2127 16:21,albuterol sulfate,48698,49502069203,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,37398076,24-07-2127 16:21,albuterol sulfate [ProAir HFA],28090,21695042308,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,37398076,24-07-2127 16:21,amoxicillin,8996,10544054615,1,3,Aminopenicillin Antibiotic
+10001884,37398076,24-07-2127 16:21,Aspirin,16995,10135017301,1,575,Salicylate Analgesics
+10001884,37398076,24-07-2127 16:21,Aspirin,16995,10135017301,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10001884,37398076,24-07-2127 16:21,Calcium Citrate +,44491,10939028933,1,6143,Minerals and Electrolytes - Calcium Replacement/Vitamin D Combinations
+10001884,37398076,24-07-2127 16:21,Centrum Silver,48094,11822228070,1,727,Geriatric Vitamins
+10001884,37398076,24-07-2127 16:21,cod liver oil,2188,10712042010,1,701,Multivitamins
+10001884,37398076,24-07-2127 16:21,diltiazem HCl,16570,10370083005,1,4610,Calcium Channel Blockers - Benzothiazepines
+10001884,37398076,24-07-2127 16:21,fluticasone,18368,12280027016,1,301,Nasal Corticosteroids
+10001884,37398076,24-07-2127 16:21,hydrochlorothiazide,8183,10135013510,1,254,Diuretic - Thiazides and Related
+10001884,37398076,24-07-2127 16:21,isosorbide mononitrate,23474,13668010601,1,206,Antianginal - Coronary Vasodilators (Nitrates)
+10001884,37398076,24-07-2127 16:21,latanoprost,27370,17478062512,1,855,"Ophthalmic-Intraocular Pressure Reducing Agents, Prostaglandin Analogs"
+10001884,37398076,24-07-2127 16:21,omeprazole,33530,10544034130,1,445,Gastric Acid Secretion Reducing Agents - Proton Pump Inhibitors (PPIs)
+10001884,37398076,24-07-2127 16:21,Spiriva with HandiHaler,50714,35356021530,1,6461,"Asthma/COPD - Anticholinergic Agents, Inhaled Long Acting"
+10001884,37398076,24-07-2127 16:21,Symbicort,62726,54569646600,1,3179,Asthma/COPD Therapy - Beta Adrenergic-Glucocorticoid Combinations
+10001884,37398076,24-07-2127 16:21,theophylline,93,11845036001,1,370,Asthma Therapy - Xanthines
+10001884,37398076,24-07-2127 16:21,varenicline [Chantix Starting Month Pak],60898,21695094553,1,5948,"Smoking Deterrents - Nicotinic Receptor Partial Agonist, alpha4beta2"
+10001884,37398076,24-07-2127 16:21,Zocor,16578,10135051005,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10001884,37461620,23-06-2130 19:48,acetaminophen,4489,10135012301,1,577,Analgesic or Antipyretic Non-Opioid
+10001884,37461620,23-06-2130 19:48,albuterol sulfate,48698,49502069203,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,37461620,23-06-2130 19:48,albuterol sulfate [ProAir HFA],28090,21695042308,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,37461620,23-06-2130 19:48,amiodarone,266,13107005605,1,2734,Antiarrhythmic - Class III
+10001884,37461620,23-06-2130 19:48,Aspirin,16995,10135017301,1,575,Salicylate Analgesics
+10001884,37461620,23-06-2130 19:48,Aspirin,16995,10135017301,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10001884,37461620,23-06-2130 19:48,atorvastatin,29967,10135064910,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10001884,37461620,23-06-2130 19:48,calcium citrate-vitamin D3 [Calcium Citrate +],44491,10939028933,1,6143,Minerals and Electrolytes - Calcium Replacement/Vitamin D Combinations
+10001884,37461620,23-06-2130 19:48,Centrum Silver,48094,11822228070,1,727,Geriatric Vitamins
+10001884,37461620,23-06-2130 19:48,codeine-guaifenesin,45669,16571030216,1,5686,Opioid Antitussive-Expectorant Combinations
+10001884,37461620,23-06-2130 19:48,cod liver oil,2188,10712042010,1,701,Multivitamins
+10001884,37461620,23-06-2130 19:48,diltiazem HCl,16570,10370083005,1,4610,Calcium Channel Blockers - Benzothiazepines
+10001884,37461620,23-06-2130 19:48,dorzolamide,23513,24208048510,1,873,Ophthalmic - Carbonic Anhydrase Inhibitors
+10001884,37461620,23-06-2130 19:48,fluticasone,18368,12280027016,1,301,Nasal Corticosteroids
+10001884,37461620,23-06-2130 19:48,fluticasone-salmeterol [Advair Diskus],43367,21695019601,1,3179,Asthma/COPD Therapy - Beta Adrenergic-Glucocorticoid Combinations
+10001884,37461620,23-06-2130 19:48,hydrochlorothiazide,8183,10135013510,1,254,Diuretic - Thiazides and Related
+10001884,37461620,23-06-2130 19:48,isosorbide mononitrate,23474,13668010601,1,206,Antianginal - Coronary Vasodilators (Nitrates)
+10001884,37461620,23-06-2130 19:48,latanoprost,27370,17478062512,1,855,"Ophthalmic-Intraocular Pressure Reducing Agents, Prostaglandin Analogs"
+10001884,37461620,23-06-2130 19:48,lorazepam,3757,11845015001,1,523,Antianxiety Agent - Benzodiazepines
+10001884,37461620,23-06-2130 19:48,lorazepam,3757,11845015001,2,6615,Benzodiazepines
+10001884,37461620,23-06-2130 19:48,ranitidine HCl,11674,10544036030,1,443,Gastric Acid Secretion Reducers - Histamine H2-Receptor Antagonists
+10001884,37461620,23-06-2130 19:48,theophylline,93,11845036001,1,370,Asthma Therapy - Xanthines
+10001884,37461620,23-06-2130 19:48,tiotropium bromide [Spiriva with HandiHaler],50714,35356021530,1,6461,"Asthma/COPD - Anticholinergic Agents, Inhaled Long Acting"
+10001884,37461620,23-06-2130 19:48,tramadol,23139,10135051901,1,583,Analgesic Opioid Agonists
+10001884,37641024,21-08-2130 12:33,acetaminophen,4489,10135012301,1,577,Analgesic or Antipyretic Non-Opioid
+10001884,37641024,21-08-2130 12:33,albuterol sulfate,48698,49502069203,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,37641024,21-08-2130 12:33,albuterol sulfate [ProAir HFA],28090,21695042308,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,37641024,21-08-2130 12:33,amiodarone,266,13107005605,1,2734,Antiarrhythmic - Class III
+10001884,37641024,21-08-2130 12:33,Aspirin,16995,10135017301,1,575,Salicylate Analgesics
+10001884,37641024,21-08-2130 12:33,Aspirin,16995,10135017301,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10001884,37641024,21-08-2130 12:33,atorvastatin,29967,10135064910,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10001884,37641024,21-08-2130 12:33,calcium citrate-vitamin D3 [Calcium Citrate +],44491,10939028933,1,6143,Minerals and Electrolytes - Calcium Replacement/Vitamin D Combinations
+10001884,37641024,21-08-2130 12:33,Centrum Silver,48094,11822228070,1,727,Geriatric Vitamins
+10001884,37641024,21-08-2130 12:33,clotrimazole [Gyne-Lotrimin],13245,10939057833,1,3106,Vaginal Antifungal - Imidazoles
+10001884,37641024,21-08-2130 12:33,codeine-guaifenesin,45669,16571030216,1,5686,Opioid Antitussive-Expectorant Combinations
+10001884,37641024,21-08-2130 12:33,cod liver oil,2188,10712042010,1,701,Multivitamins
+10001884,37641024,21-08-2130 12:33,diltiazem HCl,16570,10370083005,1,4610,Calcium Channel Blockers - Benzothiazepines
+10001884,37641024,21-08-2130 12:33,dorzolamide,23513,24208048510,1,873,Ophthalmic - Carbonic Anhydrase Inhibitors
+10001884,37641024,21-08-2130 12:33,fluticasone,18368,12280027016,1,301,Nasal Corticosteroids
+10001884,37641024,21-08-2130 12:33,fluticasone-salmeterol [Advair Diskus],43367,21695019601,1,3179,Asthma/COPD Therapy - Beta Adrenergic-Glucocorticoid Combinations
+10001884,37641024,21-08-2130 12:33,hydrochlorothiazide,8183,10135013510,1,254,Diuretic - Thiazides and Related
+10001884,37641024,21-08-2130 12:33,isosorbide mononitrate,23474,13668010601,1,206,Antianginal - Coronary Vasodilators (Nitrates)
+10001884,37641024,21-08-2130 12:33,latanoprost,27370,17478062512,1,855,"Ophthalmic-Intraocular Pressure Reducing Agents, Prostaglandin Analogs"
+10001884,37641024,21-08-2130 12:33,lorazepam,3757,11845015001,1,523,Antianxiety Agent - Benzodiazepines
+10001884,37641024,21-08-2130 12:33,lorazepam,3757,11845015001,2,6615,Benzodiazepines
+10001884,37641024,21-08-2130 12:33,ranitidine HCl,11674,10544036030,1,443,Gastric Acid Secretion Reducers - Histamine H2-Receptor Antagonists
+10001884,37641024,21-08-2130 12:33,theophylline,93,11845036001,1,370,Asthma Therapy - Xanthines
+10001884,37641024,21-08-2130 12:33,tiotropium bromide [Spiriva with HandiHaler],50714,35356021530,1,6461,"Asthma/COPD - Anticholinergic Agents, Inhaled Long Acting"
+10001884,37641024,21-08-2130 12:33,tramadol,23139,10135051901,1,583,Analgesic Opioid Agonists
+10001884,37641024,21-08-2130 12:34,Xarelto,68119,42254037601,1,6182,Direct Factor Xa Inhibitors
+10001884,37691489,30-09-2130 10:09,acetaminophen,4489,10135012301,1,577,Analgesic or Antipyretic Non-Opioid
+10001884,37691489,30-09-2130 10:09,albuterol sulfate,48698,49502069203,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,37691489,30-09-2130 10:09,albuterol sulfate [ProAir HFA],28090,21695042308,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,37691489,30-09-2130 10:09,amiodarone,266,13107005605,1,2734,Antiarrhythmic - Class III
+10001884,37691489,30-09-2130 10:09,Aspirin,16995,10135017301,1,575,Salicylate Analgesics
+10001884,37691489,30-09-2130 10:09,Aspirin,16995,10135017301,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10001884,37691489,30-09-2130 10:09,atorvastatin,29967,10135064910,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10001884,37691489,30-09-2130 10:09,calcium citrate-vitamin D3 [Calcium Citrate +],44491,10939028933,1,6143,Minerals and Electrolytes - Calcium Replacement/Vitamin D Combinations
+10001884,37691489,30-09-2130 10:09,Centrum Silver,48094,11822228070,1,727,Geriatric Vitamins
+10001884,37691489,30-09-2130 10:09,clotrimazole [Gyne-Lotrimin],13245,10939057833,1,3106,Vaginal Antifungal - Imidazoles
+10001884,37691489,30-09-2130 10:09,codeine-guaifenesin,45669,16571030216,1,5686,Opioid Antitussive-Expectorant Combinations
+10001884,37691489,30-09-2130 10:09,cod liver oil,2188,10712042010,1,701,Multivitamins
+10001884,37691489,30-09-2130 10:09,diltiazem HCl,16570,10370083005,1,4610,Calcium Channel Blockers - Benzothiazepines
+10001884,37691489,30-09-2130 10:09,dorzolamide,23513,24208048510,1,873,Ophthalmic - Carbonic Anhydrase Inhibitors
+10001884,37691489,30-09-2130 10:09,fluticasone,18368,12280027016,1,301,Nasal Corticosteroids
+10001884,37691489,30-09-2130 10:09,fluticasone-salmeterol [Advair Diskus],43367,21695019601,1,3179,Asthma/COPD Therapy - Beta Adrenergic-Glucocorticoid Combinations
+10001884,37691489,30-09-2130 10:09,hydrochlorothiazide,8183,10135013510,1,254,Diuretic - Thiazides and Related
+10001884,37691489,30-09-2130 10:09,isosorbide mononitrate,23474,13668010601,1,206,Antianginal - Coronary Vasodilators (Nitrates)
+10001884,37691489,30-09-2130 10:09,latanoprost,27370,17478062512,1,855,"Ophthalmic-Intraocular Pressure Reducing Agents, Prostaglandin Analogs"
+10001884,37691489,30-09-2130 10:09,lorazepam,3757,11845015001,1,523,Antianxiety Agent - Benzodiazepines
+10001884,37691489,30-09-2130 10:09,lorazepam,3757,11845015001,2,6615,Benzodiazepines
+10001884,37691489,30-09-2130 10:09,prednisone,6753,10544091330,1,2750,Glucocorticoids
+10001884,37691489,30-09-2130 10:09,ranitidine HCl,11674,10544036030,1,443,Gastric Acid Secretion Reducers - Histamine H2-Receptor Antagonists
+10001884,37691489,30-09-2130 10:09,theophylline,93,11845036001,1,370,Asthma Therapy - Xanthines
+10001884,37691489,30-09-2130 10:09,tiotropium bromide [Spiriva with HandiHaler],50714,35356021530,1,6461,"Asthma/COPD - Anticholinergic Agents, Inhaled Long Acting"
+10001884,37691489,30-09-2130 10:09,tramadol,23139,10135051901,1,583,Analgesic Opioid Agonists
+10001884,38021228,13-10-2130 22:59,acetaminophen,4489,10135012301,1,577,Analgesic or Antipyretic Non-Opioid
+10001884,38021228,13-10-2130 22:59,amiodarone,266,13107005605,1,2734,Antiarrhythmic - Class III
+10001884,38021228,13-10-2130 22:59,Aspirin,16995,10135017301,1,575,Salicylate Analgesics
+10001884,38021228,13-10-2130 22:59,Aspirin,16995,10135017301,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10001884,38021228,13-10-2130 22:59,atorvastatin,29967,10135064910,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10001884,38021228,13-10-2130 22:59,dorzolamide,23513,24208048510,1,873,Ophthalmic - Carbonic Anhydrase Inhibitors
+10001884,38021228,13-10-2130 22:59,fluticasone,18368,12280027016,1,301,Nasal Corticosteroids
+10001884,38021228,13-10-2130 22:59,hydrochlorothiazide,8183,10135013510,1,254,Diuretic - Thiazides and Related
+10001884,38021228,13-10-2130 22:59,isosorbide mononitrate,23474,13668010601,1,206,Antianginal - Coronary Vasodilators (Nitrates)
+10001884,38021228,13-10-2130 22:59,latanoprost,27370,17478062512,1,855,"Ophthalmic-Intraocular Pressure Reducing Agents, Prostaglandin Analogs"
+10001884,38021228,13-10-2130 22:59,lorazepam,3757,11845015001,1,523,Antianxiety Agent - Benzodiazepines
+10001884,38021228,13-10-2130 22:59,lorazepam,3757,11845015001,2,6615,Benzodiazepines
+10001884,38021228,13-10-2130 22:59,prednisone,6753,10544091330,1,2750,Glucocorticoids
+10001884,38021228,13-10-2130 22:59,ranitidine HCl,11674,10544036030,1,443,Gastric Acid Secretion Reducers - Histamine H2-Receptor Antagonists
+10001884,38021228,13-10-2130 23:20,cefpodoxime,16932,12280010520,1,13,Cephalosporin Antibiotics - 3rd Generation
+10001884,38021228,13-10-2130 23:20,Colace,3009,10135011101,1,414,Laxative - Surfactant
+10001884,38021228,13-10-2130 23:21,ferrous sulfate,1636,10939023211,1,785,Minerals and Electrolytes - Iron
+10001884,38021228,13-10-2130 23:22,ipratropium bromide,59081,12280037213,1,6460,"Asthma/COPD - Anticholinergic Agents, Inhaled Short Acting"
+10001884,38021228,13-10-2130 23:22,polyethylene glycol 3350,41843,10572081002,1,409,Laxative - Saline and Osmotic
+10001884,38021228,13-10-2130 23:23,theophylline,91,11845035901,1,370,Asthma Therapy - Xanthines
+10001884,38021228,13-10-2130 23:24,albuterol sulfate,5039,12280024125,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,38021228,13-10-2130 23:24,apixaban,70414,50090143700,1,6182,Direct Factor Xa Inhibitors
+10001884,38021228,13-10-2130 23:24,diltiazem HCl,24537,24658017130,1,4610,Calcium Channel Blockers - Benzothiazepines
+10001884,38021228,13-10-2130 23:25,multivitamin with minerals,2512,10712060070,1,704,Multivitamin and Mineral Combinations
+10001884,38021228,13-10-2130 23:26,tiotropium bromide,50714,35356021530,1,6461,"Asthma/COPD - Anticholinergic Agents, Inhaled Long Acting"
+10001884,38056159,07-11-2130 14:38,acetaminophen,4489,10135012301,1,577,Analgesic or Antipyretic Non-Opioid
+10001884,38056159,07-11-2130 14:38,albuterol sulfate,48698,49502069203,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,38056159,07-11-2130 14:38,albuterol sulfate [ProAir HFA],28090,21695042308,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,38056159,07-11-2130 14:38,amiodarone,266,13107005605,1,2734,Antiarrhythmic - Class III
+10001884,38056159,07-11-2130 14:38,Aspirin,16995,10135017301,1,575,Salicylate Analgesics
+10001884,38056159,07-11-2130 14:38,Aspirin,16995,10135017301,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10001884,38056159,07-11-2130 14:38,atorvastatin,29967,10135064910,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10001884,38056159,07-11-2130 14:38,calcium citrate-vitamin D3 [Calcium Citrate +],44491,10939028933,1,6143,Minerals and Electrolytes - Calcium Replacement/Vitamin D Combinations
+10001884,38056159,07-11-2130 14:38,Centrum Silver,48094,11822228070,1,727,Geriatric Vitamins
+10001884,38056159,07-11-2130 14:38,clotrimazole [Gyne-Lotrimin],13245,10939057833,1,3106,Vaginal Antifungal - Imidazoles
+10001884,38056159,07-11-2130 14:38,codeine-guaifenesin,45669,16571030216,1,5686,Opioid Antitussive-Expectorant Combinations
+10001884,38056159,07-11-2130 14:38,cod liver oil,2188,10712042010,1,701,Multivitamins
+10001884,38056159,07-11-2130 14:38,diltiazem HCl,16570,10370083005,1,4610,Calcium Channel Blockers - Benzothiazepines
+10001884,38056159,07-11-2130 14:38,docusate sodium [Colace],3009,10135011101,1,414,Laxative - Surfactant
+10001884,38056159,07-11-2130 14:38,dorzolamide,23513,24208048510,1,873,Ophthalmic - Carbonic Anhydrase Inhibitors
+10001884,38056159,07-11-2130 14:38,ferrous sulfate,1645,10006070015,1,785,Minerals and Electrolytes - Iron
+10001884,38056159,07-11-2130 14:38,fluticasone,18368,12280027016,1,301,Nasal Corticosteroids
+10001884,38056159,07-11-2130 14:38,fluticasone-salmeterol [Advair Diskus],43367,21695019601,1,3179,Asthma/COPD Therapy - Beta Adrenergic-Glucocorticoid Combinations
+10001884,38056159,07-11-2130 14:38,hydrochlorothiazide,8183,10135013510,1,254,Diuretic - Thiazides and Related
+10001884,38056159,07-11-2130 14:38,ipratropium bromide,21700,12280009430,1,6460,"Asthma/COPD - Anticholinergic Agents, Inhaled Short Acting"
+10001884,38056159,07-11-2130 14:38,isosorbide mononitrate,23474,13668010601,1,206,Antianginal - Coronary Vasodilators (Nitrates)
+10001884,38056159,07-11-2130 14:38,latanoprost,27370,17478062512,1,855,"Ophthalmic-Intraocular Pressure Reducing Agents, Prostaglandin Analogs"
+10001884,38056159,07-11-2130 14:38,lorazepam,3757,11845015001,1,523,Antianxiety Agent - Benzodiazepines
+10001884,38056159,07-11-2130 14:38,lorazepam,3757,11845015001,2,6615,Benzodiazepines
+10001884,38056159,07-11-2130 14:38,prednisone,6753,10544091330,1,2750,Glucocorticoids
+10001884,38056159,07-11-2130 14:38,ranitidine HCl,11674,10544036030,1,443,Gastric Acid Secretion Reducers - Histamine H2-Receptor Antagonists
+10001884,38056159,07-11-2130 14:38,theophylline,93,11845036001,1,370,Asthma Therapy - Xanthines
+10001884,38056159,07-11-2130 14:38,tiotropium bromide [Spiriva with HandiHaler],50714,35356021530,1,6461,"Asthma/COPD - Anticholinergic Agents, Inhaled Long Acting"
+10001884,38056159,07-11-2130 14:38,tramadol,23139,10135051901,1,583,Analgesic Opioid Agonists
+10001884,38261474,15-04-2130 19:18,acetaminophen,4489,10135012301,1,577,Analgesic or Antipyretic Non-Opioid
+10001884,38261474,15-04-2130 19:18,albuterol sulfate,48698,49502069203,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,38261474,15-04-2130 19:18,albuterol sulfate [ProAir HFA],28090,21695042308,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,38261474,15-04-2130 19:18,Aspirin,16995,10135017301,1,575,Salicylate Analgesics
+10001884,38261474,15-04-2130 19:18,Aspirin,16995,10135017301,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10001884,38261474,15-04-2130 19:18,atorvastatin,29967,10135064910,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10001884,38261474,15-04-2130 19:18,calcium citrate-vitamin D3 [Calcium Citrate +],44491,10939028933,1,6143,Minerals and Electrolytes - Calcium Replacement/Vitamin D Combinations
+10001884,38261474,15-04-2130 19:18,Centrum Silver,48094,11822228070,1,727,Geriatric Vitamins
+10001884,38261474,15-04-2130 19:18,clopidogrel,38164,13668014105,1,5795,Platelet Aggregation Inhibitors - Thienopyridine Agents
+10001884,38261474,15-04-2130 19:18,codeine-guaifenesin,45669,16571030216,1,5686,Opioid Antitussive-Expectorant Combinations
+10001884,38261474,15-04-2130 19:18,cod liver oil,2188,10712042010,1,701,Multivitamins
+10001884,38261474,15-04-2130 19:18,diltiazem HCl,16570,10370083005,1,4610,Calcium Channel Blockers - Benzothiazepines
+10001884,38261474,15-04-2130 19:18,fluticasone,18368,12280027016,1,301,Nasal Corticosteroids
+10001884,38261474,15-04-2130 19:18,fluticasone-salmeterol [Advair Diskus],43367,21695019601,1,3179,Asthma/COPD Therapy - Beta Adrenergic-Glucocorticoid Combinations
+10001884,38261474,15-04-2130 19:18,hydrochlorothiazide,8183,10135013510,1,254,Diuretic - Thiazides and Related
+10001884,38261474,15-04-2130 19:18,isosorbide mononitrate,23474,13668010601,1,206,Antianginal - Coronary Vasodilators (Nitrates)
+10001884,38261474,15-04-2130 19:18,latanoprost,27370,17478062512,1,855,"Ophthalmic-Intraocular Pressure Reducing Agents, Prostaglandin Analogs"
+10001884,38261474,15-04-2130 19:18,lorazepam,3757,11845015001,1,523,Antianxiety Agent - Benzodiazepines
+10001884,38261474,15-04-2130 19:18,lorazepam,3757,11845015001,2,6615,Benzodiazepines
+10001884,38261474,15-04-2130 19:18,ranitidine HCl,11674,10544036030,1,443,Gastric Acid Secretion Reducers - Histamine H2-Receptor Antagonists
+10001884,38261474,15-04-2130 19:18,theophylline,93,11845036001,1,370,Asthma Therapy - Xanthines
+10001884,38261474,15-04-2130 19:18,tiotropium bromide [Spiriva with HandiHaler],50714,35356021530,1,6461,"Asthma/COPD - Anticholinergic Agents, Inhaled Long Acting"
+10001884,38261474,15-04-2130 19:18,tramadol,23139,10135051901,1,583,Analgesic Opioid Agonists
+10001884,38343289,15-07-2128 16:27,acetaminophen,4489,10135012301,1,577,Analgesic or Antipyretic Non-Opioid
+10001884,38343289,15-07-2128 16:27,albuterol sulfate,48698,49502069203,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,38343289,15-07-2128 16:27,albuterol sulfate [ProAir HFA],28090,21695042308,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,38343289,15-07-2128 16:27,Aspirin,16995,10135017301,1,575,Salicylate Analgesics
+10001884,38343289,15-07-2128 16:27,Aspirin,16995,10135017301,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10001884,38343289,15-07-2128 16:27,budesonide-formoterol [Symbicort],62726,54569646600,1,3179,Asthma/COPD Therapy - Beta Adrenergic-Glucocorticoid Combinations
+10001884,38343289,15-07-2128 16:27,Calcium Citrate +,44491,10939028933,1,6143,Minerals and Electrolytes - Calcium Replacement/Vitamin D Combinations
+10001884,38343289,15-07-2128 16:27,Centrum Silver,48094,11822228070,1,727,Geriatric Vitamins
+10001884,38343289,15-07-2128 16:27,clobetasol,7635,10337016215,1,3326,Dermatological - Glucocorticoid
+10001884,38343289,15-07-2128 16:27,clopidogrel,38164,13668014105,1,5795,Platelet Aggregation Inhibitors - Thienopyridine Agents
+10001884,38343289,15-07-2128 16:27,cod liver oil,2188,10712042010,1,701,Multivitamins
+10001884,38343289,15-07-2128 16:27,diltiazem HCl,16570,10370083005,1,4610,Calcium Channel Blockers - Benzothiazepines
+10001884,38343289,15-07-2128 16:27,fluticasone,18368,12280027016,1,301,Nasal Corticosteroids
+10001884,38343289,15-07-2128 16:27,hydrochlorothiazide,8183,10135013510,1,254,Diuretic - Thiazides and Related
+10001884,38343289,15-07-2128 16:27,isosorbide mononitrate,23474,13668010601,1,206,Antianginal - Coronary Vasodilators (Nitrates)
+10001884,38343289,15-07-2128 16:27,latanoprost,27370,17478062512,1,855,"Ophthalmic-Intraocular Pressure Reducing Agents, Prostaglandin Analogs"
+10001884,38343289,15-07-2128 16:27,simvastatin [Zocor],16578,10135051005,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10001884,38343289,15-07-2128 16:27,theophylline,93,11845036001,1,370,Asthma Therapy - Xanthines
+10001884,38343289,15-07-2128 16:27,tiotropium bromide [Spiriva with HandiHaler],50714,35356021530,1,6461,"Asthma/COPD - Anticholinergic Agents, Inhaled Long Acting"
+10001884,38708413,05-10-2130 16:14,acetaminophen,4489,10135012301,1,577,Analgesic or Antipyretic Non-Opioid
+10001884,38708413,05-10-2130 16:14,albuterol sulfate,48698,49502069203,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,38708413,05-10-2130 16:14,albuterol sulfate [ProAir HFA],28090,21695042308,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,38708413,05-10-2130 16:14,amiodarone,266,13107005605,1,2734,Antiarrhythmic - Class III
+10001884,38708413,05-10-2130 16:14,Aspirin,16995,10135017301,1,575,Salicylate Analgesics
+10001884,38708413,05-10-2130 16:14,Aspirin,16995,10135017301,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10001884,38708413,05-10-2130 16:14,atorvastatin,29967,10135064910,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10001884,38708413,05-10-2130 16:14,calcium citrate-vitamin D3 [Calcium Citrate +],44491,10939028933,1,6143,Minerals and Electrolytes - Calcium Replacement/Vitamin D Combinations
+10001884,38708413,05-10-2130 16:14,Centrum Silver,48094,11822228070,1,727,Geriatric Vitamins
+10001884,38708413,05-10-2130 16:14,clotrimazole [Gyne-Lotrimin],13245,10939057833,1,3106,Vaginal Antifungal - Imidazoles
+10001884,38708413,05-10-2130 16:14,codeine-guaifenesin,45669,16571030216,1,5686,Opioid Antitussive-Expectorant Combinations
+10001884,38708413,05-10-2130 16:14,cod liver oil,2188,10712042010,1,701,Multivitamins
+10001884,38708413,05-10-2130 16:14,diltiazem HCl,16570,10370083005,1,4610,Calcium Channel Blockers - Benzothiazepines
+10001884,38708413,05-10-2130 16:14,dorzolamide,23513,24208048510,1,873,Ophthalmic - Carbonic Anhydrase Inhibitors
+10001884,38708413,05-10-2130 16:14,fluticasone,18368,12280027016,1,301,Nasal Corticosteroids
+10001884,38708413,05-10-2130 16:14,fluticasone-salmeterol [Advair Diskus],43367,21695019601,1,3179,Asthma/COPD Therapy - Beta Adrenergic-Glucocorticoid Combinations
+10001884,38708413,05-10-2130 16:14,hydrochlorothiazide,8183,10135013510,1,254,Diuretic - Thiazides and Related
+10001884,38708413,05-10-2130 16:14,isosorbide mononitrate,23474,13668010601,1,206,Antianginal - Coronary Vasodilators (Nitrates)
+10001884,38708413,05-10-2130 16:14,latanoprost,27370,17478062512,1,855,"Ophthalmic-Intraocular Pressure Reducing Agents, Prostaglandin Analogs"
+10001884,38708413,05-10-2130 16:14,lorazepam,3757,11845015001,1,523,Antianxiety Agent - Benzodiazepines
+10001884,38708413,05-10-2130 16:14,lorazepam,3757,11845015001,2,6615,Benzodiazepines
+10001884,38708413,05-10-2130 16:14,ranitidine HCl,11674,10544036030,1,443,Gastric Acid Secretion Reducers - Histamine H2-Receptor Antagonists
+10001884,38708413,05-10-2130 16:14,theophylline,93,11845036001,1,370,Asthma Therapy - Xanthines
+10001884,38708413,05-10-2130 16:14,tiotropium bromide [Spiriva with HandiHaler],50714,35356021530,1,6461,"Asthma/COPD - Anticholinergic Agents, Inhaled Long Acting"
+10001884,38708413,05-10-2130 16:39,Eliquis,70414,50090143700,1,6182,Direct Factor Xa Inhibitors
+10001884,39739775,28-11-2130 14:40,acetaminophen,4489,10135012301,1,577,Analgesic or Antipyretic Non-Opioid
+10001884,39739775,28-11-2130 14:40,albuterol sulfate,48698,49502069203,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,39739775,28-11-2130 14:40,albuterol sulfate [ProAir HFA],28090,21695042308,1,5970,"Asthma/COPD Therapy - Beta 2-Adrenergic Agents, Inhaled, Short Acting"
+10001884,39739775,28-11-2130 14:40,Aspirin,16995,10135017301,1,575,Salicylate Analgesics
+10001884,39739775,28-11-2130 14:40,Aspirin,16995,10135017301,2,5843,Platelet Aggregation Inhibitors - Salicylates
+10001884,39739775,28-11-2130 14:40,atorvastatin,29967,10135064910,1,2747,Antihyperlipidemic - HMG CoA Reductase Inhibitors (statins)
+10001884,39739775,28-11-2130 14:40,calcium citrate-vitamin D3 [Calcium Citrate +],44491,10939028933,1,6143,Minerals and Electrolytes - Calcium Replacement/Vitamin D Combinations
+10001884,39739775,28-11-2130 14:40,Centrum Silver,48094,11822228070,1,727,Geriatric Vitamins
+10001884,39739775,28-11-2130 14:40,clotrimazole [Gyne-Lotrimin],13245,10939057833,1,3106,Vaginal Antifungal - Imidazoles
+10001884,39739775,28-11-2130 14:40,codeine-guaifenesin,45669,16571030216,1,5686,Opioid Antitussive-Expectorant Combinations
+10001884,39739775,28-11-2130 14:40,cod liver oil,2188,10712042010,1,701,Multivitamins
+10001884,39739775,28-11-2130 14:40,diltiazem HCl,16571,10370083105,1,4610,Calcium Channel Blockers - Benzothiazepines
+10001884,39739775,28-11-2130 14:40,docusate sodium [Colace],3009,10135011101,1,414,Laxative - Surfactant
+10001884,39739775,28-11-2130 14:40,dorzolamide,23513,24208048510,1,873,Ophthalmic - Carbonic Anhydrase Inhibitors
+10001884,39739775,28-11-2130 14:40,ferrous sulfate,1645,10006070015,1,785,Minerals and Electrolytes - Iron
+10001884,39739775,28-11-2130 14:40,fluticasone,18368,12280027016,1,301,Nasal Corticosteroids
+10001884,39739775,28-11-2130 14:40,fluticasone-salmeterol [Advair Diskus],43367,21695019601,1,3179,Asthma/COPD Therapy - Beta Adrenergic-Glucocorticoid Combinations
+10001884,39739775,28-11-2130 14:40,hydrochlorothiazide,8183,10135013510,1,254,Diuretic - Thiazides and Related
+10001884,39739775,28-11-2130 14:40,ipratropium bromide,21700,12280009430,1,6460,"Asthma/COPD - Anticholinergic Agents, Inhaled Short Acting"
+10001884,39739775,28-11-2130 14:40,isosorbide mononitrate,23474,13668010601,1,206,Antianginal - Coronary Vasodilators (Nitrates)
+10001884,39739775,28-11-2130 14:40,latanoprost,27370,17478062512,1,855,"Ophthalmic-Intraocular Pressure Reducing Agents, Prostaglandin Analogs"
+10001884,39739775,28-11-2130 14:40,lorazepam,3757,11845015001,1,523,Antianxiety Agent - Benzodiazepines
+10001884,39739775,28-11-2130 14:40,lorazepam,3757,11845015001,2,6615,Benzodiazepines
+10001884,39739775,28-11-2130 14:40,prednisone,6753,10544091330,1,2750,Glucocorticoids
+10001884,39739775,28-11-2130 14:40,ranitidine HCl,11674,10544036030,1,443,Gastric Acid Secretion Reducers - Histamine H2-Receptor Antagonists
+10001884,39739775,28-11-2130 14:40,theophylline,93,11845036001,1,370,Asthma Therapy - Xanthines
+10001884,39739775,28-11-2130 14:40,tiotropium bromide [Spiriva with HandiHaler],50714,35356021530,1,6461,"Asthma/COPD - Anticholinergic Agents, Inhaled Long Acting"
+10001919,37651999,03-01-2124 16:16,dexamethasone,6789,10544021206,1,2750,Glucocorticoids
+10001919,37651999,03-01-2124 16:16,ferrous sulfate,1645,10006070015,1,785,Minerals and Electrolytes - Iron
+10001919,37651999,03-01-2124 16:16,magnesium,1422,10877064478,1,740,Minerals and Electrolytes - Magnesium
+10001919,37651999,03-01-2124 16:16,omeprazole,33530,10544034130,1,445,Gastric Acid Secretion Reducing Agents - Proton Pump Inhibitors (PPIs)
+10001919,37651999,03-01-2124 16:16,ondansetron HCl,16393,10544057506,1,457,Antiemetic - Selective Serotonin 5-HT3 Antagonists
+10001919,37651999,03-01-2124 16:16,potassium,1293,11694089401,1,5733,"Minerals and Electrolytes - Potassium, Oral"
+10001919,37651999,03-01-2124 16:16,prochlorperazine maleate,3846,10135036801,1,2597,"Antipsychotic - Phenothiazines, Piperazine"
